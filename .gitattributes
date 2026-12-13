@@ -1,0 +1,48 @@
+# =============================================================================
+# .gitattributes —— 统一跨平台换行符 + 二进制文件标记
+# =============================================================================
+# 工作方式：git add 时自动转换 CRLF -> LF（checkout 时反向转换）
+# 团队协作前请 git checkout -- .gitattributes && git add --renormalize .
+# =============================================================================
+
+* text=auto eol=lf
+
+# ── 文本文件：强制 LF ──────────────────────────────────────────────
+*.dart      text eol=lf
+*.yaml      text eol=lf
+*.yml       text eol=lf
+*.json      text eol=lf
+*.md        text eol=lf
+*.py        text eol=lf
+*.sh        text eol=lf
+*.gradle    text eol=lf
+*.kts       text eol=lf
+*.xml       text eol=lf
+*.plist     text eol=lf
+*.properties text eol=lf
+*.html      text eol=lf
+*.css       text eol=lf
+*.js        text eol=lf
+*.svg       text eol=lf
+*.ts        text eol=lf
+*.csproj    text eol=lf
+*.pbxproj   text diff=plist
+
+# ── 二进制文件：禁止文本处理 ────────────────────────────────────────
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.ico       binary
+*.webp      binary
+*.zip       binary
+*.apk       binary
+*.ipa       binary
+*.jar       binary
+*.so        binary
+*.wasm      binary
+*.ttf       binary
+*.otf       binary
+*.woff      binary
+*.woff2     binary
+*.pdf       binary

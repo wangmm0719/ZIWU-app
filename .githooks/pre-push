@@ -1,0 +1,45 @@
+#!/usr/bin/env bash
+# =============================================================================
+# Pre-push Hook —— Push 前守护
+# =============================================================================
+# 作用：
+#   1. 阻止直接 push 到 main 分支（必须走 PR）
+#   2. 提醒打 tag 时要同步更新 pubspec.yaml 版本号
+# =============================================================================
+
+RED='\033[0;31m'
+YELLOW='\033[1;33m'
+GREEN='\033[0;32m'
+NC='\033[0m'
+
+current_branch=$(git rev-parse --abbrev-ref HEAD)
+
+# 如果不是 main 分支，放行
+if [ "$current_branch" != "main" ]; then
+    echo -e "${GREEN}✅  非 main 分支 ($current_branch)，放行 push${NC}"
+    exit 0
+fi
+
+# main 分支检查：是否配置了禁止直接 push
+if [ -f ".main_branch_direct_push_prohibited" ]; then
+    echo -e "${RED}❌  main 分支禁止直接 push！请创建 feature 分支 + Pull Request${NC}"
+    echo -e "${YELLOW}   git checkout -b feat/your-change${NC}"
+    echo -e "${YELLOW}   git push origin feat/your-change${NC}"
+    echo -e "${YELLOW}   在 GitHub 上发起 Pull Request${NC}"
+    exit 1
+fi
+
+# 提醒打 tag 前的版本检查
+echo -e "${GREEN}✅  main 分支 push 放行${NC}"
+echo -e "${YELLOW}💡  提示：发布新版本前请确认 pubspec.yaml 版本号已更新${NC}"
+echo -e "${YELLOW}   tag 命名：v1.11.36（v前缀 + versionName）${NC}"
+
+# 检测当前 HEAD 是否有对应 tag
+head_commit=$(git rev-parse HEAD)
+if git tag --points-at "$head_commit" | grep -q .; then
+    echo -e "${GREEN}🏷️  当前 commit 已有 tag，CI/CD 将自动触发${NC}"
+else
+    echo -e "${YELLOW}ℹ️  当前 commit 暂无 tag，推送 tag 会触发 build-apk.yml${NC}"
+fi
+
+exit 0
