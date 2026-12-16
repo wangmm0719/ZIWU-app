@@ -12,15 +12,13 @@
 
 [簡體中文](README.md) · **繁體中文** · [English](README.en.md)
 
-<a href="https://trendshift.io/repositories/108262?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-108262" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/108262/daily?language=HTML" alt="jangviktor-web%2Fnihaixia | Trendshift" width="250" height="55"/></a>
-<a href="https://trendshift.io/repositories/108262?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-108262" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/108262/weekly?language=HTML" alt="jangviktor-web%2Fnihaixia | Trendshift" width="250" height="55"/></a>
 
-[![Release](https://img.shields.io/github/v/release/jangviktor-web/nihaixia-app?style=for-the-badge&color=green&label=%F0%9F%93%A5%20Download)](https://github.com/jangviktor-web/nihaixia-app/releases/latest)
+[![Release](https://img.shields.io/github/v/release/wangmm0719/ZIWU-app?style=for-the-badge&color=green&label=%F0%9F%93%A5%20Download)](https://github.com/wangmm0719/ZIWU-app/releases/latest)
 [![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3.x-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev)
 [![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)]()
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue?style=for-the-badge)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/jangviktor-web/nihaixia-app?style=for-the-badge&color=yellow)](https://github.com/jangviktor-web/nihaixia-app/stargazers)
+[![Stars](https://img.shields.io/github/stars/wangmm0719/ZIWU-app?style=for-the-badge&color=yellow)](https://github.com/wangmm0719/ZIWU-app/stargazers)
 
 <br/>
 
@@ -61,11 +59,8 @@
 
 不想裝 APK？瀏覽器直接打開，功能與 APK 一致（六經問診、方劑本草穴位、經典全文檢索、問倪師AI）：
 
-**[👉 jangviktor-web.github.io/nihaixia-app/web](https://jangviktor-web.github.io/nihaixia-app/web/)**
+**[👉 wangmm0719.github.io/ZIWU-app/web](https://wangmm0719.github.io/ZIWU-app/web/)**
 
-> ⚡ **中國大陸訪問 GitHub Pages 偏慢？** 用國內鏡像，開啟更快：
-> **[👉 子午中醫 · 線上版（國內鏡像）](https://ae68ddd6e40fef14f.app.workbuddy.host/?sharecode=JAIBL7UGO6)**
-> 功能與網頁版一致；鏡像為定期同步的快照，可能略舊於 GitHub 版。連結**必須完整包含 `?sharecode=`**，缺失會回傳 403。
 
 三點實話：**收藏與對話記錄只存在目前瀏覽器**（IndexedDB，換瀏覽器 / 清快取即遺失，不與 APK 互通）；**首次開啟約 75MB**（渲染引擎 + 離線古籍，建議 Chrome / Edge）；**繁簡轉換首次需連網**（OpenCC 走 CDN），其餘斷網可用。長期使用仍建議裝 APK。
 
@@ -412,7 +407,7 @@
 
 ## 📱 下載安裝
 
-> **子午中醫 nihaixia‑app**
+> **子午中醫 ZIWU-app**
 > 主體功能完全離線｜無需註冊｜Android 7.0+
 > 「問倪師AI」為**可選功能**：端點與 Key 由你自填，**預設關閉**，關閉時不發出任何網路請求（詳見 [PRIVACY.md](PRIVACY.md)）
 > 通用版 APK 約 82MB，分架構版 34–38MB
@@ -427,15 +422,15 @@
 
 > 🌐 不想裝 APK？**[線上網頁版免安裝試用 →](#user-content-online-web)**
 
-### 📥 方式一：下載預編譯 APK（V1.11.35）
+### 📥 方式一：下載預編譯 APK（V1.12.0）
 
-[![📦 通用版 APK](https://img.shields.io/badge/📦%20通用版-安卓安裝包-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://ghproxy.net/https://github.com/jangviktor-web/nihaixia-app/releases/download/v1.11.35/app-release.apk)
+[![📦 通用版 APK](https://img.shields.io/badge/📦%20通用版-安卓安裝包-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wangmm0719/ZIWU-app/releases/download/v1.12.0/app-release.apk)
 &nbsp;&nbsp;
-[![📦 arm64‑v8a APK](https://img.shields.io/badge/📦%20arm64‑v8a-安卓安裝包-0284CC?style=for-the-badge&logo=android&logoColor=white)](https://ghproxy.net/https://github.com/jangviktor-web/nihaixia-app/releases/download/v1.11.35/app-arm64-v8a-release.apk)
+[![📦 arm64‑v8a APK](https://img.shields.io/badge/📦%20arm64‑v8a-安卓安裝包-0284CC?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wangmm0719/ZIWU-app/releases/download/v1.12.0/app-arm64-v8a-release.apk)
 &nbsp;&nbsp;
-[![📦 armeabi‑v7a APK](https://img.shields.io/badge/📦%20armeabi‑v7a-安卓安裝包-9C27B0?style=for-the-badge&logo=android&logoColor=white)](https://ghproxy.net/https://github.com/jangviktor-web/nihaixia-app/releases/download/v1.11.35/app-armeabi-v7a-release.apk)
+[![📦 armeabi‑v7a APK](https://img.shields.io/badge/📦%20armeabi‑v7a-安卓安裝包-9C27B0?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wangmm0719/ZIWU-app/releases/download/v1.12.0/app-armeabi-v7a-release.apk)
 &nbsp;&nbsp;
-[![📦 x86_64(虛擬機器)](https://img.shields.io/badge/📦%20x86_64%28虛擬機器%29-安卓安裝包-1565C0?style=for-the-badge&logo=android&logoColor=white)](https://ghproxy.net/https://github.com/jangviktor-web/nihaixia-app/releases/download/v1.11.35/app-x86_64-release.apk)
+[![📦 x86_64(虛擬機器)](https://img.shields.io/badge/📦%20x86_64%28虛擬機器%29-安卓安裝包-1565C0?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wangmm0719/ZIWU-app/releases/download/v1.12.0/app-x86_64-release.apk)
 
 | 安裝包 | 適用裝置 |
 |:---|:---|
@@ -570,7 +565,7 @@
 > **V1.11.9 讓條文說人話**：為 170 首經方補齊「患者會怎麼說」口語畫像（大白話 + 辨證指標 + 治法 + 原文條文），辨證結果頁新增口語卡片可逐句自核；同時讓引擎聽懂"怕冷""怕風"等現代症狀詞——原先這些詞字面打不中古文條文、關聯不到方劑的老毛病，已由口語語料兜底召回，並以「增強分上限 < 1」的非劣化不變式確保原有正確排序不被打亂。
 > 
 > **含 V1.11.8 健康人基線判定**、寒熱真假八維法、六經公式分型速查等全部歷史修復。
-> 歷史版本：V1.11.8（GitHub Release）https://github.com/jangviktor-web/nihaixia-app/releases/tag/V1.11.8
+> 歷史版本：見 [GitHub Releases](https://github.com/wangmm0719/ZIWU-app/releases)
 </details>
 
 ### 🍎 iOS：未上架 App Store，需自簽安裝
@@ -583,7 +578,7 @@ iOS 的安裝包（IPA）由本專案隨每次 Release 一同發布，但**未�
 | 有電腦（Windows / macOS） | iloader + SideStore | **[SideStore 安裝教學](docs/sidestore_guide.md)** |
 | iOS 17.4 以下 | 不支援 | — |
 
-- **IPA 下載**：[`app-1.11.35-8048-unsigned.ipa`](https://github.com/jangviktor-web/nihaixia-app/releases/download/v1.11.35/app-1.11.35-8048-unsigned.ipa)（27 MB，未簽名）
+- **IPA 下載**：本倉庫暫未附帶預編譯 IPA；可在 [Actions](https://github.com/wangmm0719/ZIWU-app/actions) 手動運行 **Build iOS (unsigned IPA)** 工作流自行構建（未簽名，需自簽安裝）
 - **代價**：每 7 天在手機上續簽一次（約 1 分鐘）。憑證過期後 App 打不開，但資料不會丟
 - **前置**：一個閒置 Apple ID、Wi-Fi（簽名全程不能走行動數據）
 
@@ -594,8 +589,8 @@ iOS 的安裝包（IPA）由本專案隨每次 Release 一同發布，但**未�
 需預先配置好 Flutter 開發環境（見[快速上手](#-快速上手)）。
 
 ```bash
-git clone https://github.com/jangviktor-web/nihaixia-app.git
-cd nihaixia-app
+git clone https://github.com/wangmm0719/ZIWU-app.git
+cd ZIWU-app
 flutter pub get
 flutter build apk --release
 ```
@@ -627,8 +622,8 @@ flutter build apk --release --target-platform android-x64        # x86_64
 1. **安裝 Flutter**：參考 [Flutter 官方安裝指南](https://docs.flutter.dev/get-started/install)，並執行 `flutter doctor` 確認環境就緒。
 2. **克隆倉庫**：
    ```bash
-   git clone https://github.com/jangviktor-web/nihaixia-app.git
-   cd nihaixia-app
+   git clone https://github.com/wangmm0719/ZIWU-app.git
+   cd ZIWU-app
    ```
 3. **安裝依賴**：
    ```bash
@@ -931,7 +926,7 @@ flowchart LR
 - 許可證全文見 [LICENSE](LICENSE)；
 - 你可以自由使用、修改、分發本軟體，包括商業用途，但須保留版權宣告與許可宣告，並遵循 Apache 2.0 的條款（含變更說明、通告檔案等要求）。
 
-© 2026 jangviktor-web
+© 2026 wangmm0719
 
 ---
 
@@ -959,7 +954,7 @@ flowchart LR
 
 ## 🌟 Star History
 
-[![RepoStars](https://repostars.dev/api/embed?repo=jangviktor-web%2Fnihaixia-app&theme=grape)](https://repostars.dev/?repos=jangviktor-web%2Fnihaixia-app&theme=grape)
+[![RepoStars](https://repostars.dev/api/embed?repo=wangmm0719%2FZIWU-app&theme=grape)](https://repostars.dev/?repos=wangmm0719%2FZIWU-app&theme=grape)
 
 ---
 

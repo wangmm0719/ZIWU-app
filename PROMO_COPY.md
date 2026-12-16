@@ -68,6 +68,6 @@
 
 ### 📥 立即体验
 
-前往 [GitHub Releases](https://github.com/jangviktor-web/nihaixia-app/releases/latest) 下载预编译 APK（Android 6.0+），或 `git clone` 后本地构建。
+前往 [GitHub Releases](https://github.com/wangmm0719/ZIWU-app/releases/latest) 下载预编译 APK（Android 6.0+），或 `git clone` 后本地构建。
 
 *本 App 为中医经方学习与辅助参考工具，所有结果不可替代执业医师的诊断与治疗。急重症请立即就医。*

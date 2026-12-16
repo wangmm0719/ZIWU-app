@@ -1,0 +1,98 @@
+name: Deploy GitHub Pages
+
+# 部署站点到 GitHub Pages：
+#   根路径  /ZIWU-app/       ← docs/（产品首页、隐私政策、演示视频、截图等）
+#   Web 版  /ZIWU-app/web/   ← flutter build web --release --base-href /ZIWU-app/web/
+#
+# 触发：push 到 main（docs/lib/assets 等变动）或 Actions 页面手动触发。
+# 首次使用：仓库 Settings → Pages → Build and deployment → Source 选 GitHub Actions
+# （工作流中的 configure-pages 会尝试自动启用；若失败请手动按此设置）。
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - 'lib/**'
+      - 'web/**'
+      - 'assets/**'
+      - 'pubspec.yaml'
+      - '.github/workflows/deploy-pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+env:
+  FLUTTER_VERSION: '3.47.0'
+
+jobs:
+  build:
+    name: Build Pages site
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Flutter ${{ env.FLUTTER_VERSION }}
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: 'stable'
+          cache: true
+
+      - name: Flutter pub get
+        run: flutter pub get
+
+      - name: Prepare SQLite for web (WASM + Worker)
+        run: |
+          dart run sqflite_common_ffi_web:setup --force 2>/dev/null || \
+            dart run sqflite_common_ffi_web:setup
+          ls -l web/sqflite_sw.js web/sqlite3.wasm
+
+      - name: Build web (Pages base href)
+        run: flutter build web --release --base-href /ZIWU-app/web/
+
+      - name: Assemble Pages site
+        run: |
+          rm -rf site
+          mkdir -p site
+          cp -r docs/. site/
+          rm -rf site/web
+          mkdir -p site/web
+          cp -r build/web/. site/web/
+          test -f site/index.html
+          test -f site/web/index.html
+          test -f site/web/main.dart.js
+          du -sh site
+          echo "总文件数：$(find site -type f | wc -l)"
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

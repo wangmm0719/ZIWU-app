@@ -15,15 +15,15 @@
 | Category | Books & Reference |
 | Content rating | Everyone |
 | Price | Free |
-| Privacy policy URL | https://github.com/jangviktor-web/nihaixia-app/blob/main/PRIVACY.md |
-| Developer name | jangviktor-web |
-| Website | https://github.com/jangviktor-web/nihaixia-app |
+| Privacy policy URL | https://github.com/wangmm0719/ZIWU-app/blob/main/PRIVACY.md |
+| Developer name | wangmm0719 |
+| Website | https://github.com/wangmm0719/ZIWU-app |
 | Support email | 见 README 联系方式 |
 | APK | 从 Release v1.11.32 重新下载（见下方「素材包版本须知」） |
 | Icon | store_assets/apkpure/icon_512.png（512×512 PNG） |
 | Screenshots | store_assets/apkpure/screenshots/ 共 6 张 |
 
-> ⚠️ **素材包版本须知**：`store_assets/apkpure/app-release.apk` 与 `app-arm64-v8a-release.apk` 这两份本地副本实测仍是 **1.11.31 / versionCode 8044**（aapt2 读取确认），不是当前最新版。下次给 Amazon / 华为等渠道提交前，务必从 [Release v1.11.32](https://github.com/jangviktor-web/nihaixia-app/releases/tag/v1.11.32) 重新下载并覆盖，否则会把旧版传上去。
+> ⚠️ **素材包版本须知**：`store_assets/apkpure/app-release.apk` 与 `app-arm64-v8a-release.apk` 这两份本地副本实测仍是 **1.11.31 / versionCode 8044**（aapt2 读取确认），不是当前最新版。下次给 Amazon / 华为等渠道提交前，务必从 [Release v1.11.32](https://github.com/wangmm0719/ZIWU-app/releases/tag/v1.11.32) 重新下载并覆盖，否则会把旧版传上去。
 >
 > 隐私政策链接已从 `blob/master` 改为 `blob/main`：`master` 分支自 2026-11-07 起仅作历史/回滚保留，不再更新，`main` 才是默认分支。
 
@@ -75,7 +75,7 @@ Offline TCM study reference: Shang Han Lun, Jin Gui Yao Lue, materia medica, acu
 【免责声明】
 本应用是中医经方与传统文化的学习参考工具，不提供医疗服务。任何辨证结果或方剂建议都不能替代执业医师的诊断与治疗，请遵医嘱用药；急症、重症请立即就医。紫微斗数、易经、四柱等模块属传统民俗文化参考内容，与医学无关，不构成任何预测或建议。
 
-开源地址：https://github.com/jangviktor-web/nihaixia-app
+开源地址：https://github.com/wangmm0719/ZIWU-app
 
 ---
 
@@ -115,7 +115,7 @@ No sign-up. Core content runs entirely on your phone and works with no connectio
 **Disclaimer**
 This app is a study and reference tool for classical Chinese formulas and traditional culture. It does not provide medical services, and no pattern-differentiation result or formula suggestion can replace diagnosis and treatment by a licensed physician. Follow your doctor's advice when taking medication; seek immediate medical care for acute or severe conditions. The Zi Wei Dou Shu, Yi Jing and Four Pillars modules are traditional folk-culture reference content, unrelated to medicine, and do not constitute any prediction or advice.
 
-Source code: https://github.com/jangviktor-web/nihaixia-app
+Source code: https://github.com/wangmm0719/ZIWU-app
 
 ---
 

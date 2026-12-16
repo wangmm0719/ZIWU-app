@@ -45,7 +45,7 @@ SideStore 一直有个门槛：**必须先用电脑**把它装进 iPhone。很�
 2. **WireGuard**（App Store 免费）—— 用来做本地回环
 3. Wi-Fi（签名全程必须连 Wi-Fi，蜂窝不行）
 4. 你的 Apple ID（建议用闲置小号）
-5. 子午中医 IPA：[从 Release 下载](https://github.com/jangviktor-web/nihaixia-app/releases/download/v1.11.35/app-1.11.35-8048-unsigned.ipa)
+5. 子午中医 IPA：在 [Actions](https://github.com/wangmm0719/ZIWU-app/actions) 运行 **Build iOS (unsigned IPA)** 工作流获取未签名 IPA
 
 ### 第一步：配置 Loopback
 
@@ -140,14 +140,14 @@ SideInstaller 和 SideStore 都能装 IPA。两种方式：
 在 iPhone 的 Safari 里打开这个链接，会把子午中医的 IPA 交给 SideInstaller 安装：
 
 ```
-https://sideinstaller.net/open.html?url=https%3A%2F%2Fgithub.com%2Fjangviktor-web%2Fnihaixia-app%2Freleases%2Fdownload%2Fv1.11.35%2Fapp-1.11.35-8048-unsigned.ipa
+https://sideinstaller.net/open.html?url=<替换为你的未签名 IPA 直链>
 ```
 
 中间那个 `open.html` 只是中转页（iOS 不允许 `sideinstaller://` 直接点击），它会显示 IPA 的来源域名，确认是 `github.com` 再点继续。
 
 ### 方式二：从文件导入
 
-1. Safari 打开 [Release 页面](https://github.com/jangviktor-web/nihaixia-app/releases/tag/v1.11.35)，下载 `app-1.11.35-8048-unsigned.ipa`
+1. Safari 打开 [Actions 页面](https://github.com/wangmm0719/ZIWU-app/actions)，运行 **Build iOS (unsigned IPA)** 工作流并下载未签名 IPA
 2. 文件存到「文件」App → 下载
 3. 打开 **SideStore** → **My Apps** → 左上角 **「+」** → 选这个 IPA
    （或打开 **SideInstaller** → **Install IPA** → 选文件）

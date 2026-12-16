@@ -19,9 +19,6 @@
 name: Sync Latest Release to Gitee
 
 on:
-  workflow_run:
-    workflows: ["Build APK & Release"]
-    types: [completed]
   workflow_dispatch:
     inputs:
       tag:
@@ -50,7 +47,7 @@ jobs:
             echo "tag=${{ inputs.tag }}" >> "$GITHUB_OUTPUT"
           else
             # build-apk 刚发布的 release 即最新，取最新 tag 同步
-            TAG=$(gh release list --repo jangviktor-web/nihaixia-app --limit 1 --json tagName --jq '.[0].tagName')
+            TAG=$(gh release list --repo wangmm0719/ZIWU-app --limit 1 --json tagName --jq '.[0].tagName')
             echo "tag=$TAG" >> "$GITHUB_OUTPUT"
             echo "自动解析到 tag: $TAG"
           fi
@@ -64,7 +61,7 @@ jobs:
         run: |
           mkdir -p dist
           gh release download "${{ steps.tag.outputs.tag }}" \
-            --repo jangviktor-web/nihaixia-app \
+            --repo wangmm0719/ZIWU-app \
             --pattern 'app-*.apk' --dir dist
           ls -la dist/
 
@@ -74,7 +71,7 @@ jobs:
           # checkout 默认不拉 tag，先取回本地再推 Gitee
           git fetch origin "refs/tags/${{ steps.tag.outputs.tag }}:refs/tags/${{ steps.tag.outputs.tag }}" || true
           git remote add gitee \
-            "https://jangviktor:${{ secrets.GITEE_TOKEN }}@gitee.com/jangviktor/nihaixia-app.git" || true
+            "https://wangmm0719:${{ secrets.GITEE_TOKEN }}@gitee.com/wangmm0719/ZIWU-app.git" || true
           git push gitee "refs/tags/${{ steps.tag.outputs.tag }}" --force || true
 
       - name: Read release notes
@@ -97,8 +94,8 @@ jobs:
           draft: 'false'
           prerelease: 'false'
           gitee-token: ${{ secrets.GITEE_TOKEN }}
-          gitee-owner: 'jangviktor'
-          gitee-repo: 'nihaixia-app'
+          gitee-owner: 'wangmm0719'
+          gitee-repo: 'ZIWU-app'
           gitee-target-commitish: 'master'
           asset-files: |
             dist/app-arm64-v8a-release.apk
@@ -109,7 +106,7 @@ jobs:
           set -euo pipefail
           TAG="${{ steps.tag.outputs.tag }}"
           CODE=$(curl -s -o /tmp/rel.json -w '%{http_code}' \
-            "https://gitee.com/api/v5/repos/jangviktor/nihaixia-app/releases/tags/$TAG?access_token=$GITEE_TOKEN")
+            "https://gitee.com/api/v5/repos/wangmm0719/ZIWU-app/releases/tags/$TAG?access_token=$GITEE_TOKEN")
           echo "HTTP $CODE"
           [ "$CODE" = "200" ] || exit 1
           jq -r '[.assets[]? | .name] | join(", ")' /tmp/rel.json

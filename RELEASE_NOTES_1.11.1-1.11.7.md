@@ -145,7 +145,7 @@ V1.11.4 的筛选分类在后台异步计算，部分时机下未完成即刷新
 
 | 版本 | 链接 |
 |------|------|
-| GitHub Release（双版本） | https://github.com/jangviktor-web/nihaixia-app/releases/tag/V1.11.7 |
+| GitHub Release（双版本） | https://github.com/wangmm0719/ZIWU-app/releases/tag/V1.11.7 |
 | 推荐·arm64 新手机（23.7MB） | `app-arm64-v8a-release.apk` |
 | 通用版·所有机型（63.4MB） | `app-release.apk` |
 

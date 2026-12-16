@@ -4,7 +4,7 @@
 
 ## 先聊，再动手
 
-- 提 Bug / 需求前先搜一下 [Issues](https://github.com/jangviktor-web/nihaixia-app/issues)，避免重复。
+- 提 Bug / 需求前先搜一下 [Issues](https://github.com/wangmm0719/ZIWU-app/issues)，避免重复。
 - 较大的改动（新模块、数据结构调整、UI 大改）请先开 Issue 说明思路，确认方向后再写代码，省得白做。
 - 纯内容纠错（错别字、方剂组成、穴位定位）也欢迎，直接提 Issue 并附出处即可。
 

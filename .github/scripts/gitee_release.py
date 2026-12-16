@@ -8,8 +8,8 @@
 必需环境变量
     GITEE_TOKEN      Gitee 私人令牌（头像 → 设置 → 安全设置 → 私人令牌，勾 projects）
 可选
-    GITEE_OWNER      默认 jangviktor
-    GITEE_REPO       默认 nihaixia-app
+    GITEE_OWNER      默认 wangmm0719
+    GITEE_REPO       默认 ZIWU-app
     APK_DIR          默认 build/app/outputs/flutter-apk（只认下列 4 个固定文件名）
     GITHUB_REF_NAME  CI 自动提供（tag 名，如 v1.11.23）
 
@@ -35,8 +35,8 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-OWNER = os.environ.get('GITEE_OWNER', 'jangviktor')
-REPO = os.environ.get('GITEE_REPO', 'nihaixia-app')
+OWNER = os.environ.get('GITEE_OWNER', 'wangmm0719')
+REPO = os.environ.get('GITEE_REPO', 'ZIWU-app')
 TOK = (os.environ.get('GITEE_TOKEN') or '').strip()
 TAG = (os.environ.get('GITHUB_REF_NAME') or '').strip()
 APK_DIR = os.environ.get('APK_DIR', 'build/app/outputs/flutter-apk')
@@ -120,7 +120,7 @@ if os.path.isfile(note):
     body = io.open(note, encoding='utf-8').read()
     # 图片改走 Gitee 本仓 raw，避免国内访问 jsDelivr 不稳
     body = body.replace(
-        'https://cdn.jsdelivr.net/gh/jangviktor-web/nihaixia-app@master/docs/images/',
+        'https://cdn.jsdelivr.net/gh/wangmm0719/ZIWU-app@main/docs/images/',
         'https://gitee.com/%s/%s/raw/master/docs/images/' % (OWNER, REPO))
 else:
     log('提示：未找到 %s，发行版正文留空' % note)

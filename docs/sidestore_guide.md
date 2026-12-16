@@ -7,7 +7,7 @@
 
 ## 先看清楚：这条路适合谁
 
-Apple 不允许安装没有签名的 App。Apple 的 Release 里那个 `app-1.11.35-8048-unsigned.ipa` 是**未签名**的，直接装会报 `kAMDMissingCodeSigningEntitlementError`。
+Apple 不允许安装没有签名的 App。未签名的 IPA 直接装会报 `kAMDMissingCodeSigningEntitlementError`。
 
 SideStore 做的事，是**用你自己的 Apple ID 给这个 IPA 签一次名**，让它能在你的 iPhone 上运行。它走的是苹果给开发者准备的正规签名机制，不是漏洞。
 
@@ -33,7 +33,7 @@ SideStore 做的事，是**用你自己的 Apple ID 给这个 IPA 签一次名**
 | 3 | 数据线 | 原装或认证线，第三方劣质线会导致设备识别失败 |
 | 4 | Apple ID | 免费账号即可。**建议专门注册一个小号**用于侧载 |
 | 5 | Wi-Fi | 手机和电脑连**同一个** Wi-Fi。蜂窝网络不行——SideStore 依赖设备内的本地 VPN 通信 |
-| 6 | 子午中医 IPA | 从 [Releases](https://github.com/jangviktor-web/nihaixia-app/releases/tag/v1.11.35) 下载 `app-1.11.35-8048-unsigned.ipa`（约 27 MB） |
+| 6 | 子午中医 IPA | 在 [Actions](https://github.com/wangmm0719/ZIWU-app/actions) 运行 **Build iOS (unsigned IPA)** 工作流获取未签名 IPA（约 27 MB） |
 
 ---
 
@@ -111,7 +111,7 @@ SideStore 靠设备内的一条本地回环与系统服务通信，**安装、�
 
 ## 第六步：安装子午中医
 
-1. 用 iPhone 的 Safari 打开 [Release 页面](https://github.com/jangviktor-web/nihaixia-app/releases/tag/v1.11.35)，下载 `app-1.11.35-8048-unsigned.ipa`
+1. 用 iPhone 的 Safari 打开 [Actions 页面](https://github.com/wangmm0719/ZIWU-app/actions)，运行 **Build iOS (unsigned IPA)** 工作流并下载未签名 IPA
 2. 文件会存到「文件」App 的「下载」里
 3. 打开 SideStore → **My Apps** → 左上角 **「+」**
 4. 选择刚才下载的 IPA，等待签名安装完成

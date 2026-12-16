@@ -6,8 +6,8 @@
 import sys, os, json, subprocess
 
 TOKEN = os.environ.get("GITEE_TOKEN")
-OWNER = "jangviktor"
-REPO = "nihaixia-app"
+OWNER = "wangmm0719"
+REPO = "ZIWU-app"
 API = "https://gitee.com/api/v5"
 TAG = sys.argv[1]
 APK = os.path.abspath(sys.argv[2])  # 绝对路径，避免 Windows 下 curl -F @相对路径解析失败

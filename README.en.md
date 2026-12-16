@@ -12,15 +12,13 @@ Offline-first · All data on-device · No sign-up · Ready out of the box (fully
 
 [简体中文](README.md) · [繁體中文](README.zh-Hant.md) · **English**
 
-<a href="https://trendshift.io/repositories/108262?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-108262" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/108262/daily?language=HTML" alt="jangviktor-web%2Fnihaixia | Trendshift" width="250" height="55"/></a>
-<a href="https://trendshift.io/repositories/108262?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-108262" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/108262/weekly?language=HTML" alt="jangviktor-web%2Fnihaixia | Trendshift" width="250" height="55"/></a>
 
-[![Release](https://img.shields.io/github/v/release/jangviktor-web/nihaixia-app?style=for-the-badge&color=green&label=%F0%9F%93%A5%20Download)](https://github.com/jangviktor-web/nihaixia-app/releases/latest)
+[![Release](https://img.shields.io/github/v/release/wangmm0719/ZIWU-app?style=for-the-badge&color=green&label=%F0%9F%93%A5%20Download)](https://github.com/wangmm0719/ZIWU-app/releases/latest)
 [![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3.x-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev)
 [![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)]()
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue?style=for-the-badge)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/jangviktor-web/nihaixia-app?style=for-the-badge&color=yellow)](https://github.com/jangviktor-web/nihaixia-app/stargazers)
+[![Stars](https://img.shields.io/github/stars/wangmm0719/ZIWU-app?style=for-the-badge&color=yellow)](https://github.com/wangmm0719/ZIWU-app/stargazers)
 
 <br/>
 
@@ -61,11 +59,8 @@ Offline-first · All data on-device · No sign-up · Ready out of the box (fully
 
 No APK needed — open it in a browser with the same features (six-meridian consultation, formulas / herbs / acupoints, full-text classics search, Ask Master Ni AI):
 
-**[👉 jangviktor-web.github.io/nihaixia-app/web](https://jangviktor-web.github.io/nihaixia-app/web/)**
+**[👉 wangmm0719.github.io/ZIWU-app/web](https://wangmm0719.github.io/ZIWU-app/web/)**
 
-> ⚡ **Slow GitHub Pages from mainland China?** Use the mirror instead:
-> **[👉 Han Tang TCM — web version (China mirror)](https://ae68ddd6e40fef14f.app.workbuddy.host/?sharecode=JAIBL7UGO6)**
-> Same features; the mirror is a periodically synced snapshot and may lag slightly behind the GitHub version. The link **must include the full `?sharecode=`**, otherwise it returns 403.
 
 Three things to know: **bookmarks and chat history live only in the current browser** (IndexedDB — clearing site data or switching browsers loses them, and they do not sync with the APK); **first load is ~75 MB** (rendering engine + offline classics; Chrome / Edge recommended); **the first Simplified/Traditional conversion needs network** (OpenCC via CDN), everything else works offline. For long-term use, install the APK.
 
@@ -433,15 +428,15 @@ From left to right: ① **Daily Chinese almanac · Zodiac clash** — the day's 
 
 > 🌐 No APK? **[Try the web version — no install →](#user-content-online-web)**
 
-### 📥 Method 1: Download Prebuilt APK (V1.11.35)
+### 📥 Method 1: Download Prebuilt APK (V1.12.0)
 
-[![📦 Universal APK](https://img.shields.io/badge/📦%20Universal%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://ghproxy.net/https://github.com/jangviktor-web/nihaixia-app/releases/download/v1.11.35/app-release.apk)
+[![📦 Universal APK](https://img.shields.io/badge/📦%20Universal%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wangmm0719/ZIWU-app/releases/download/v1.12.0/app-release.apk)
 &nbsp;&nbsp;
-[![📦 arm64‑v8a APK](https://img.shields.io/badge/📦%20arm64‑v8a%20APK-0284CC?style=for-the-badge&logo=android&logoColor=white)](https://ghproxy.net/https://github.com/jangviktor-web/nihaixia-app/releases/download/v1.11.35/app-arm64-v8a-release.apk)
+[![📦 arm64‑v8a APK](https://img.shields.io/badge/📦%20arm64‑v8a%20APK-0284CC?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wangmm0719/ZIWU-app/releases/download/v1.12.0/app-arm64-v8a-release.apk)
 &nbsp;&nbsp;
-[![📦 armeabi‑v7a APK](https://img.shields.io/badge/📦%20armeabi‑v7a%20APK-9C27B0?style=for-the-badge&logo=android&logoColor=white)](https://ghproxy.net/https://github.com/jangviktor-web/nihaixia-app/releases/download/v1.11.35/app-armeabi-v7a-release.apk)
+[![📦 armeabi‑v7a APK](https://img.shields.io/badge/📦%20armeabi‑v7a%20APK-9C27B0?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wangmm0719/ZIWU-app/releases/download/v1.12.0/app-armeabi-v7a-release.apk)
 &nbsp;&nbsp;
-[![📦 x86_64 Emulator APK](https://img.shields.io/badge/📦%20x86_64%20Emulator%20APK-1565C0?style=for-the-badge&logo=android&logoColor=white)](https://ghproxy.net/https://github.com/jangviktor-web/nihaixia-app/releases/download/v1.11.35/app-x86_64-release.apk)
+[![📦 x86_64 Emulator APK](https://img.shields.io/badge/📦%20x86_64%20Emulator%20APK-1565C0?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wangmm0719/ZIWU-app/releases/download/v1.12.0/app-x86_64-release.apk)
 
 | Package | Recommended for |
 |:---|:---|
@@ -576,7 +571,7 @@ From left to right: ① **Daily Chinese almanac · Zodiac clash** — the day's 
 > **V1.11.9 Let the clauses speak plain language**: added "What the patient would say" colloquial profiles to 170 classical formulas (plain language + differentiation indicators + treatment + original clause), with a colloquial card on the result page that can be checked line by line; the engine also now understands modern symptom words like "aversion to cold" and "aversion to wind" — the old problem where these words literally missed the classical clauses and could not be linked to formulas is now covered by colloquial-corpus fallback recall, with a "enhancement cap < 1" non-degradation invariant ensuring the original correct ordering is never disrupted.
 > 
 > **Includes the V1.11.8 healthy-person baseline determination**, the eight-dimension method for true/false cold and heat, the Six-Meridian formula quick-reference typing, and all other historical fixes.
-> Historical versions: V1.11.8 (GitHub Release) https://github.com/jangviktor-web/nihaixia-app/releases/tag/V1.11.8
+> Historical versions: see [GitHub Releases](https://github.com/wangmm0719/ZIWU-app/releases)
 </details>
 
 ### 🍎 iOS: not on the App Store — self-sign to install
@@ -589,7 +584,7 @@ The iOS package (IPA) ships with every Release from this project, but it is **no
 | Have a computer | iloader + SideStore | **[SideStore guide](docs/sidestore_guide.md)** |
 | iOS below 17.4 | Not supported | — |
 
-- **IPA**: [`app-1.11.35-8048-unsigned.ipa`](https://github.com/jangviktor-web/nihaixia-app/releases/download/v1.11.35/app-1.11.35-8048-unsigned.ipa) (27 MB, unsigned)
+- **IPA**: No prebuilt IPA is attached to this repo; run the **Build iOS (unsigned IPA)** workflow in [Actions](https://github.com/wangmm0719/ZIWU-app/actions) to build one (unsigned, self-sign required).
 - **Cost**: re-sign on the phone every 7 days (~1 min). Expiry blocks launching but keeps your data
 - **Requires**: a spare Apple ID and Wi-Fi (cellular does not work for signing)
 
@@ -600,8 +595,8 @@ The iOS package (IPA) ships with every Release from this project, but it is **no
 You need a Flutter development environment set up first (see [Quick Start](#-quick-start)).
 
 ```bash
-git clone https://github.com/jangviktor-web/nihaixia-app.git
-cd nihaixia-app
+git clone https://github.com/wangmm0719/ZIWU-app.git
+cd ZIWU-app
 flutter pub get
 flutter build apk --release
 ```
@@ -633,8 +628,8 @@ flutter build apk --release --target-platform android-x64        # x86_64
 1. **Install Flutter**: follow the [Flutter official installation guide](https://docs.flutter.dev/get-started/install) and run `flutter doctor` to confirm your environment is ready.
 2. **Clone the repository**:
    ```bash
-   git clone https://github.com/jangviktor-web/nihaixia-app.git
-   cd nihaixia-app
+   git clone https://github.com/wangmm0719/ZIWU-app.git
+   cd ZIWU-app
    ```
 3. **Install dependencies**:
    ```bash
@@ -941,7 +936,7 @@ This project is released under the **Apache License 2.0**.
 - See [LICENSE](LICENSE) for the full license text;
 - You may freely use, modify, and distribute this software, including for commercial purposes, provided you retain the copyright and license notices and follow the Apache 2.0 terms (including change notices and NOTICE file requirements).
 
-© 2026 jangviktor-web
+© 2026 wangmm0719
 
 ---
 
@@ -969,7 +964,7 @@ This app is a TCM classical-formula **learning and auxiliary reference tool**; n
 
 ## 🌟 Star History
 
-[![RepoStars](https://repostars.dev/api/embed?repo=jangviktor-web%2Fnihaixia-app&theme=grape)](https://repostars.dev/?repos=jangviktor-web%2Fnihaixia-app&theme=grape)
+[![RepoStars](https://repostars.dev/api/embed?repo=wangmm0719%2FZIWU-app&theme=grape)](https://repostars.dev/?repos=wangmm0719%2FZIWU-app&theme=grape)
 
 ---
 

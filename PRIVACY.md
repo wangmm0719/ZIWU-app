@@ -1,6 +1,6 @@
 # 隐私政策 / Privacy Policy
 
-**子午中医（nihaixia-app）**
+**子午中医（ZIWU-app）**
 最后更新：2026-11-06 · 版本 1.11.31
 
 ---
@@ -68,8 +68,8 @@
 
 ### 7. 联系方式
 
-- 项目仓库：https://github.com/jangviktor-web/nihaixia-app
-- 问题反馈：https://github.com/jangviktor-web/nihaixia-app/issues
+- 项目仓库：https://github.com/wangmm0719/ZIWU-app
+- 问题反馈：https://github.com/wangmm0719/ZIWU-app/issues
 - 安全披露：见 [SECURITY.md](SECURITY.md)
 
 ---
@@ -137,6 +137,6 @@ Updates to this policy ship with app releases and are mirrored in this file and 
 
 ### 7. Contact
 
-- Repository: https://github.com/jangviktor-web/nihaixia-app
-- Issues: https://github.com/jangviktor-web/nihaixia-app/issues
+- Repository: https://github.com/wangmm0719/ZIWU-app
+- Issues: https://github.com/wangmm0719/ZIWU-app/issues
 - Security disclosure: see [SECURITY.md](SECURITY.md)

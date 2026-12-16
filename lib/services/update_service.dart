@@ -36,12 +36,12 @@ class UpdateInfo {
 }
 
 class UpdateService {
-  static const _repoOwner = 'jangviktor-web';
-  static const _repoName = 'nihaixia-app';
+  static const _repoOwner = 'wangmm0719';
+  static const _repoName = 'ZIWU-app';
   // 同一份代码在 Gitee 的镜像仓库：CI 发布时会同步 tag 并建同名发行版，
   // 作为国内可达的备用下载源（见 .github/scripts/gitee_release.py）。
-  static const _giteeOwner = 'jangviktor';
-  static const _giteeRepo = 'nihaixia-app';
+  static const _giteeOwner = 'wangmm0719';
+  static const _giteeRepo = 'ZIWU-app';
   static const _ghDownloadBase =
       'https://github.com/$_repoOwner/$_repoName/releases/download';
   static const _giteeDownloadBase =

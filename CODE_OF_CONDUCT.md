@@ -30,8 +30,8 @@
 
 遇到违规行为，可以通过以下方式联系维护者：
 
-- 在 [Issues](https://github.com/jangviktor-web/nihaixia-app/issues) 里 @jangviktor-web 说明情况（涉及隐私的请勿公开细节）；或
-- 通过 [私密安全报告](https://github.com/jangviktor-web/nihaixia-app/security/advisories/new) 提交，只有维护者可见。
+- 在 [Issues](https://github.com/wangmm0719/ZIWU-app/issues) 里 @wangmm0719 说明情况（涉及隐私的请勿公开细节）；或
+- 通过 [私密安全报告](https://github.com/wangmm0719/ZIWU-app/security/advisories/new) 提交，只有维护者可见。
 
 维护者会在合理时间内回应，视情节采取提醒、删除内容、暂时或永久禁止参与等措施，并尽量保护举报者隐私。
 

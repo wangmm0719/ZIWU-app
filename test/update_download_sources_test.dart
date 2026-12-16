@@ -10,7 +10,7 @@ void main() {
   test('放行：本项目 GitHub 官方资产主机', () {
     expect(
         UpdateService.isTrustedDownloadHost(
-            'https://github.com/jangviktor-web/nihaixia-app/releases/download/v1.11.23/app-arm64-v8a-release.apk'),
+            'https://github.com/wangmm0719/ZIWU-app/releases/download/v1.11.23/app-arm64-v8a-release.apk'),
         isTrue);
     expect(
         UpdateService.isTrustedDownloadHost(
@@ -21,7 +21,7 @@ void main() {
   test('放行：本项目 Gitee 发行版备用主机', () {
     expect(
         UpdateService.isTrustedDownloadHost(
-            'https://gitee.com/jangviktor/nihaixia-app/releases/download/v1.11.23/app-arm64-v8a-release.apk'),
+            'https://gitee.com/wangmm0719/ZIWU-app/releases/download/v1.11.23/app-arm64-v8a-release.apk'),
         isTrue);
     // Gitee 下载 302 到 foruda.gitee.com
     expect(
@@ -32,7 +32,7 @@ void main() {
 
   test('第三方代理 ghproxy：默认拒绝，显式开启后才放行', () {
     const mirror =
-        'https://ghproxy.net/https://github.com/jangviktor-web/nihaixia-app/releases/download/v1.11.23/app-arm64-v8a-release.apk';
+        'https://ghproxy.net/https://github.com/wangmm0719/ZIWU-app/releases/download/v1.11.23/app-arm64-v8a-release.apk';
     expect(UpdateService.isTrustedDownloadHost(mirror), isFalse);
     expect(UpdateService.isTrustedDownloadHost(mirror, allowMirror: true), isTrue);
   });
@@ -116,9 +116,9 @@ void main() {
 
   test('备用源：Gitee 放行 arm64 + 通用包，v7a/x86_64 拒绝；GitHub 全放行', () {
     const gh =
-        'https://github.com/jangviktor-web/nihaixia-app/releases/download';
+        'https://github.com/wangmm0719/ZIWU-app/releases/download';
     const gitee =
-        'https://gitee.com/jangviktor/nihaixia-app/releases/download';
+        'https://gitee.com/wangmm0719/ZIWU-app/releases/download';
     expect(
         UpdateService.fallbackApkUrl(
             gitee, 'v1.11.32', 'app-arm64-v8a-release.apk'),

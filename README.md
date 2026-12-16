@@ -12,15 +12,13 @@
 
 **简体中文** · [繁體中文](README.zh-Hant.md) · [English](README.en.md)
 
-<a href="https://trendshift.io/repositories/108262?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-108262" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/108262/daily?language=HTML" alt="jangviktor-web%2Fnihaixia | Trendshift" width="250" height="55"/></a>
-<a href="https://trendshift.io/repositories/108262?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-108262" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/108262/weekly?language=HTML" alt="jangviktor-web%2Fnihaixia | Trendshift" width="250" height="55"/></a>
 
-[![Release](https://img.shields.io/github/v/release/jangviktor-web/nihaixia-app?style=for-the-badge&color=green&label=%F0%9F%93%A5%20Download)](https://github.com/jangviktor-web/nihaixia-app/releases/latest)
+[![Release](https://img.shields.io/github/v/release/wangmm0719/ZIWU-app?style=for-the-badge&color=green&label=%F0%9F%93%A5%20Download)](https://github.com/wangmm0719/ZIWU-app/releases/latest)
 [![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3.x-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev)
 [![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)]()
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue?style=for-the-badge)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/jangviktor-web/nihaixia-app?style=for-the-badge&color=yellow)](https://github.com/jangviktor-web/nihaixia-app/stargazers)
+[![Stars](https://img.shields.io/github/stars/wangmm0719/ZIWU-app?style=for-the-badge&color=yellow)](https://github.com/wangmm0719/ZIWU-app/stargazers)
 
 <br/>
 
@@ -38,7 +36,7 @@
 | 古籍原文 · 灵枢 | 知识库 · 实用工具 | 梅花易数 · 卦象解读 |
 | ![灵枢原文](docs/demo-4.webp) | ![知识库工具](docs/demo-5.webp) | ![梅花易数](docs/demo-6.webp) |
 
-[🎬 播放完整视频（2 分 35 秒）](https://jangviktor-web.github.io/nihaixia-app/demo.mp4)
+[🎬 播放完整视频（2 分 35 秒）](https://wangmm0719.github.io/ZIWU-app/demo.mp4)
 
 > 2 分 35 秒实录：问倪师 AI 答「偏头痛怎么办」（少阳经 · 小柴胡汤）、关联医案（生附子）、易经卦象解读。
 
@@ -75,11 +73,8 @@
 
 不想装 APK？浏览器直接打开，功能与 APK 一致（六经问诊、方剂本草穴位、经典全文检索、问倪师AI）：
 
-**[👉 jangviktor-web.github.io/nihaixia-app/web](https://jangviktor-web.github.io/nihaixia-app/web/)**
+**[👉 wangmm0719.github.io/ZIWU-app/web](https://wangmm0719.github.io/ZIWU-app/web/)**
 
-> ⚡ **国内访问 GitHub Pages 偏慢？** 用国内镜像，打开更快：
-> **[👉 子午中医 · 在线版（国内镜像）](https://ae68ddd6e40fef14f.app.workbuddy.host/?sharecode=JAIBL7UGO6)**
-> 功能与网页版一致；镜像为定期同步的快照，可能略旧于 GitHub 版。链接**必须完整包含 `?sharecode=`**，缺失会返回 403。
 
 三点实话：**收藏与对话记录只存当前浏览器**（IndexedDB，换浏览器 / 清缓存即丢，不与 APK 互通）；**首次打开约 75MB**（渲染引擎 + 离线古籍，建议 Chrome / Edge）；**繁简转换首次需联网**（OpenCC 走 CDN），其余断网可用。长期使用仍建议装 APK。
 
@@ -419,7 +414,7 @@
 
 ## 📱 下载安装
 
-> **子午中医 nihaixia‑app**
+> **子午中医 ZIWU-app**
 > 主体功能完全离线｜无需注册｜Android 7.0+
 > 「问倪师AI」为**可选功能**：端点与 Key 由你自填，**默认关闭**，关闭时不发出任何网络请求（详见 [PRIVACY.md](PRIVACY.md)）
 > 通用版 APK 约 82MB，分架构版 34–38MB
@@ -434,15 +429,15 @@
 
 > 🌐 不想装 APK？**[在线网页版免安装试用 →](#user-content-online-web)**
 
-### 📥 方式一：下载预编译 APK（V1.11.35）
+### 📥 方式一：下载预编译 APK（V1.12.0）
 
-[![📦 通用版 APK](https://img.shields.io/badge/📦%20通用版-安卓安装包-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://ghproxy.net/https://github.com/jangviktor-web/nihaixia-app/releases/download/v1.11.35/app-release.apk)
+[![📦 通用版 APK](https://img.shields.io/badge/📦%20通用版-安卓安装包-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wangmm0719/ZIWU-app/releases/download/v1.12.0/app-release.apk)
 &nbsp;&nbsp;
-[![📦 arm64‑v8a APK](https://img.shields.io/badge/📦%20arm64‑v8a-安卓安装包-0284CC?style=for-the-badge&logo=android&logoColor=white)](https://ghproxy.net/https://github.com/jangviktor-web/nihaixia-app/releases/download/v1.11.35/app-arm64-v8a-release.apk)
+[![📦 arm64‑v8a APK](https://img.shields.io/badge/📦%20arm64‑v8a-安卓安装包-0284CC?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wangmm0719/ZIWU-app/releases/download/v1.12.0/app-arm64-v8a-release.apk)
 &nbsp;&nbsp;
-[![📦 armeabi‑v7a APK](https://img.shields.io/badge/📦%20armeabi‑v7a-安卓安装包-9C27B0?style=for-the-badge&logo=android&logoColor=white)](https://ghproxy.net/https://github.com/jangviktor-web/nihaixia-app/releases/download/v1.11.35/app-armeabi-v7a-release.apk)
+[![📦 armeabi‑v7a APK](https://img.shields.io/badge/📦%20armeabi‑v7a-安卓安装包-9C27B0?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wangmm0719/ZIWU-app/releases/download/v1.12.0/app-armeabi-v7a-release.apk)
 &nbsp;&nbsp;
-[![📦 x86_64(虚拟机)](https://img.shields.io/badge/📦%20x86_64%28虚拟机%29-安卓安装包-1565C0?style=for-the-badge&logo=android&logoColor=white)](https://ghproxy.net/https://github.com/jangviktor-web/nihaixia-app/releases/download/v1.11.35/app-x86_64-release.apk)
+[![📦 x86_64(虚拟机)](https://img.shields.io/badge/📦%20x86_64%28虚拟机%29-安卓安装包-1565C0?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wangmm0719/ZIWU-app/releases/download/v1.12.0/app-x86_64-release.apk)
 
 | 安装包 | 适用设备 |
 |:---|:---|
@@ -591,7 +586,7 @@
 > **V1.11.9 让条文说人话**：为 170 首经方补齐「患者会怎么说」口语画像（大白话 + 辨证指针 + 治法 + 原文条文），辨证结果页新增口语卡片可逐句自核；同时让引擎听懂"怕冷""怕风"等现代症状词——原先这些词字面打不中古文条文、关联不到方剂的老毛病，已由口语语料兜底召回，并以「增强分上限 < 1」的非劣化不变式确保原有正确排序不被打乱。
 > 
 > **含 V1.11.8 健康人基线判定**、寒热真假八维法、六经公式分型速查等全部历史修复。
-> 历史版本：V1.11.8（GitHub Release）https://github.com/jangviktor-web/nihaixia-app/releases/tag/V1.11.8
+> 历史版本：见 [GitHub Releases](https://github.com/wangmm0719/ZIWU-app/releases)
 
 </details>
 
@@ -605,7 +600,7 @@ iOS 的安装包（IPA）由本项目随每次 Release 一同发布，但**未�
 | 有电脑（Windows / macOS） | iloader + SideStore | **[SideStore 安装教程](docs/sidestore_guide.md)** |
 | iOS 17.4 以下 | 不支持 | — |
 
-- **IPA 下载**：[`app-1.11.35-8048-unsigned.ipa`](https://github.com/jangviktor-web/nihaixia-app/releases/download/v1.11.35/app-1.11.35-8048-unsigned.ipa)（27 MB，未签名）
+- **IPA 下载**：本仓库暂未附带预编译 IPA；可在 [Actions](https://github.com/wangmm0719/ZIWU-app/actions) 手动运行 **Build iOS (unsigned IPA)** 工作流自行构建（未签名，需自签安装）
 - **代价**：每 7 天在手机上续签一次（约 1 分钟）。证书过期后 App 打不开，但数据不会丢
 - **前置**：一个闲置 Apple ID、Wi-Fi（签名全程不能走蜂窝数据）
 
@@ -616,8 +611,8 @@ iOS 的安装包（IPA）由本项目随每次 Release 一同发布，但**未�
 需预先配置好 Flutter 开发环境（见[快速上手](#-快速上手)）。
 
 ```bash
-git clone https://github.com/jangviktor-web/nihaixia-app.git
-cd nihaixia-app
+git clone https://github.com/wangmm0719/ZIWU-app.git
+cd ZIWU-app
 flutter pub get
 flutter build apk --release
 ```
@@ -649,8 +644,8 @@ flutter build apk --release --target-platform android-x64        # x86_64
 1. **安装 Flutter**：参考 [Flutter 官方安装指南](https://docs.flutter.dev/get-started/install)，并运行 `flutter doctor` 确认环境就绪。
 2. **克隆仓库**：
    ```bash
-   git clone https://github.com/jangviktor-web/nihaixia-app.git
-   cd nihaixia-app
+   git clone https://github.com/wangmm0719/ZIWU-app.git
+   cd ZIWU-app
    ```
 3. **安装依赖**：
    ```bash
@@ -953,7 +948,7 @@ flowchart LR
 - 许可证全文见 [LICENSE](LICENSE)；
 - 你可以自由使用、修改、分发本软件，包括商业用途，但须保留版权声明与许可声明，并遵循 Apache 2.0 的条款（含变更说明、通告文件等要求）。
 
-© 2026 jangviktor-web
+© 2026 wangmm0719
 
 ---
 
@@ -981,7 +976,7 @@ flowchart LR
 
 ## 🌟 Star History
 
-[![RepoStars](https://repostars.dev/api/embed?repo=jangviktor-web%2Fnihaixia-app&theme=grape)](https://repostars.dev/?repos=jangviktor-web%2Fnihaixia-app&theme=grape)
+[![RepoStars](https://repostars.dev/api/embed?repo=wangmm0719%2FZIWU-app&theme=grape)](https://repostars.dev/?repos=wangmm0719%2FZIWU-app&theme=grape)
 
 ---
 

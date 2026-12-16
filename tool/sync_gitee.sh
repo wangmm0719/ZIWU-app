@@ -18,10 +18,10 @@ cd "$(dirname "$0")/.."
 [ -f tool/.gitee.env ] && . tool/.gitee.env
 : "${GITEE_TOKEN:?先 export GITEE_TOKEN=...（或写进 tool/.gitee.env）}"
 
-GH_OWNER=jangviktor-web
-GH_REPO=nihaixia-app
-GITEE_OWNER=${GITEE_OWNER:-jangviktor}
-GITEE_REPO=${GITEE_REPO:-nihaixia-app}
+GH_OWNER=wangmm0719
+GH_REPO=ZIWU-app
+GITEE_OWNER=${GITEE_OWNER:-wangmm0719}
+GITEE_REPO=${GITEE_REPO:-ZIWU-app}
 API=https://gitee.com/api/v5
 
 if [ -x "D:/Python310/python.exe" ]; then PY="D:/Python310/python.exe"; else PY=python; fi

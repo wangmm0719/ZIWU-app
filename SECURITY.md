@@ -13,7 +13,7 @@
 
 **请不要开公开 Issue。** 用 GitHub 的私密报告入口：
 
-👉 https://github.com/jangviktor-web/nihaixia-app/security/advisories/new
+👉 https://github.com/wangmm0719/ZIWU-app/security/advisories/new
 
 报告里尽量写清：
 
@@ -35,7 +35,7 @@
 ## 不在范围内
 
 - 需要 root、越狱或物理接触设备的攻击
-- 纯内容争议（方剂、穴位、医案的学术准确性）→ 请走 [Issues](https://github.com/jangviktor-web/nihaixia-app/issues)
+- 纯内容争议（方剂、穴位、医案的学术准确性）→ 请走 [Issues](https://github.com/wangmm0719/ZIWU-app/issues)
 - 已被上游依赖公开披露、且尚未有修复版本的漏洞
 - 社会工程、钓鱼站点等与本项目代码无关的问题
 
