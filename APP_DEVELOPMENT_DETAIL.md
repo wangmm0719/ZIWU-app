@@ -1,4 +1,4 @@
-# 汉唐中医 App 开发详细文档
+# 子午中医 App 开发详细文档
 
 > 最后更新：2026-05-26
 > 当前版本：v1.2.0+1 (pubspec) / v1.0.4 (APK)
@@ -63,7 +63,7 @@ nihaisha_app/
 ## 2. 依赖配置 (pubspec.yaml)
 
 - **App 名称:** `nihaisha_app`
-- **描述:** 汉唐中医 - 倪海厦六经辨证中医诊断助手
+- **描述:** 子午中医 - 倪海厦六经辨证中医诊断助手
 - **版本:** `1.2.0+1`
 - **publish_to:** `'none'`
 - **SDK 约束:** `^3.12.0`
@@ -588,7 +588,7 @@ AppBar 标题："知识库"，共 **5 个 Tab**：
 6. `runApp(const NiHaishaApp())` — 启动应用
 
 **MaterialApp 配置：**
-- Title: '汉唐中医'
+- Title: '子午中医'
 - debugShowCheckedModeBanner: false
 - Theme: Material 3, seedColor = Color(0xFF8B4513)（马鞍棕）
 - 支持明暗主题切换
