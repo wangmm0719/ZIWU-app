@@ -173,7 +173,7 @@ class _SideNav extends StatelessWidget {
                   Icon(Icons.local_hospital, color: cs.primary, size: 22),
                   const SizedBox(width: 10),
                   Text(
-                    '汉唐中医',
+                    '子午中医',
                     style: TextStyle(
                       fontSize: 16,
                       fontWeight: FontWeight.bold,

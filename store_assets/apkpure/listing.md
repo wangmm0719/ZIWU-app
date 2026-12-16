@@ -8,7 +8,7 @@
 
 | 字段 | 值 |
 |---|---|
-| App name | 汉唐中医 · 倪海厦经方 |
+| App name | 子午中医 · 倪海厦经方 |
 | Package name | com.nihaisha.nihaisha_app |
 | Version | 1.11.32 |
 | Version code | 8045 |
@@ -41,7 +41,7 @@ Offline TCM study reference: Shang Han Lun, Jin Gui Yao Lue, materia medica, acu
 
 ## 长描述（中文）
 
-汉唐中医是一款**离线优先、完全免费**的中医经方学习与辨证参考工具，忠实还原倪海厦先生「人纪」教学体系。
+子午中医是一款**离线优先、完全免费**的中医经方学习与辨证参考工具，忠实还原倪海厦先生「人纪」教学体系。
 
 不需要注册，核心内容全部在手机本地运行，断网也能用。另有一个可选的「问倪师AI」：需要你自己填写 API 端点与 Key 才会启用，默认关闭，关闭时不产生任何网络请求。
 

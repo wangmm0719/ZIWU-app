@@ -172,7 +172,7 @@ class _BaZiPaipanScreenState extends State<BaZiPaipanScreen> {
   void _askNishi() {
     if (_result == null) return;
     // 去掉分享用的页脚，只留盘面事实。
-    final digest = _buildShareText().split('—— 来自汉唐中医').first.trim();
+    final digest = _buildShareText().split('—— 来自子午中医').first.trim();
     Navigator.push(
       context,
       MaterialPageRoute(
@@ -203,7 +203,7 @@ class _BaZiPaipanScreenState extends State<BaZiPaipanScreen> {
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text('汉唐中医 · 八字排盘',
+        Text('子午中医 · 八字排盘',
             style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
         const SizedBox(height: 4),
         Text('出生农历：${r.lunarText}',
@@ -242,7 +242,7 @@ class _BaZiPaipanScreenState extends State<BaZiPaipanScreen> {
           '起运：${f.startAge.toStringAsFixed(1)} 岁（${f.qiYunTime.year} 年交运）');
       b.writeln('大运：${f.decades.map((d) => d.ganZhi).join(' → ')}');
     }
-    b.writeln('—— 来自汉唐中医（民俗文化参考，非医疗建议）');
+    b.writeln('—— 来自子午中医（民俗文化参考，非医疗建议）');
     return b.toString();
   }
 

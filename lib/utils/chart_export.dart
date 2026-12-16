@@ -64,7 +64,7 @@ class ChartExport {
     final path = await writeTempPng(bytes, filename);
     await Share.shareXFiles(
       [XFile(path, mimeType: 'image/png')],
-      subject: '汉唐中医',
+      subject: '子午中医',
     );
   }
 
