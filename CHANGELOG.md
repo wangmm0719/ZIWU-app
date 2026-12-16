@@ -1,4 +1,4 @@
-# 汉唐中医 App 更新日志（Changelog）
+# 子午中医 App 更新日志（Changelog）
 
 > **维护约定**：本文件为项目根目录的官方变更记录。**每次发布 / 打包更新项目，必须在此追加对应版本条目**（版本号 + 变更要点 + 验证结果 + 发布信息）。
 >
@@ -9,6 +9,32 @@
 > **验证基线**：全量 `flutter test` 182/182 通过；`flutter analyze` 0 新增 error；APK 经 `aapt2`（D:/sdk/build-tools/36.0.0/aapt2.exe）校验 `versionCode`/`versionName`。
 >
 > **发布方式**：推送 `v*` tag 即由 **GitHub Actions** 自动编译并发布四个 APK 到同名 Release（配置见 `.github/workflows/build-apk.yml`，全程约 6 分钟），无需手动打包上传。如需国内加速分发，可另用 CloudStudio 部署下载页（`deploy_vXXXX/index.html` + APK）。
+
+---
+
+## [1.12.0+8050] - 2026-12-16 — 品牌重命名 汉唐中医 → 子午中医
+
+> 分支 `main`。build 号 +8050。tag `v1.12.0`。本次正式将产品品牌从「汉唐中医」统一为「子午中医」。
+
+### ✨ 新增
+- **应用商店上架文案更新**：Huawei / Amazon / APKPure 三家商店的上架指南与 listing 文案全部切为「子午中医」
+
+### 🔧 改进
+- **品牌名全量替换（运行时/用户可见层，共 18 处）**：`pubspec.yaml description`、`AndroidManifest.xml android:label`、`iOS Info.plist CFBundleDisplayName/Name`、`web/index.html title/meta/div`、`web/manifest.json PWA name/short_name`、`lib/main.dart MaterialApp title`、10 个 Dart 屏幕（首页/八字排盘/紫微排盘/梅花/五运六气/对话/收藏导出/图表导出/医案/辨证引擎）里的用户可见品牌文案、`LLM persona` 中的 App 名引用、`release/download-page` 下载页
+- **历史内容完整保留**：`CHANGELOG.md` / `RELEASE_NOTES.md` / `release_notes/*` / `release/*.md` 的版本历史维持「汉唐中医」原文（反映当时事实）；`assets/medical_cases` / `assets/SKILL.md` / `assets/bencao_lecture` 等倪海厦真实历史资料中"汉唐中医诊所/学院"字样保留（历史事实不可篡改）
+
+### 🐛 修复
+- 无（本次纯品牌文案变更，无行为改动）
+
+### ✅ 验证
+- `flutter build web --release` 通过（54s，78MB），构建产物 `build/web/index.html` 4 处「子午中医」、0 处「汉唐中医」
+- `flutter pub get` 通过
+- 运行时目录扫描：`lib/` + `android/` + `ios/` + `web/` + `store_assets/` 共 0 处「汉唐中医」残留
+- `flutter analyze` 无新增 error（仅有既有 deprecated_member_use info 一条）
+
+### ⚠️ 已知
+- `assets/SKILL.md` / `assets/medical_cases/cases_table.md` / `assets/bencao_lecture/*` 等历史原文中仍含「汉唐中医」—— 为倪海厦先生真实历史记载（1980 年创办的佛罗里达汉唐中医诊所/学院），保持原状不属误改，属合理保留
+- 既有测试基线 `quality_score_bc_test` / `ziwei_bench_test` 仍为已知问题，不计入本次
 
 ---
 
