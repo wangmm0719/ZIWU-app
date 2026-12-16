@@ -1,4 +1,4 @@
-# 用 SideStore 在 iPhone 上安装汉唐中医（完整教程）
+# 用 SideStore 在 iPhone 上安装子午中医（完整教程）
 
 > 适用：iOS 15.0 及以上 / iPhone 或 iPad ｜ 需要一台电脑 ｜ 不需要越狱，不需要付费开发者账号
 > 更新：2026-12-11 ｜ 依据 [SideStore 官方文档](https://docs.sidestore.io/zh/docs/installation/install)与 [iloader 官方仓库](https://github.com/nab138/iloader)
@@ -33,7 +33,7 @@ SideStore 做的事，是**用你自己的 Apple ID 给这个 IPA 签一次名**
 | 3 | 数据线 | 原装或认证线，第三方劣质线会导致设备识别失败 |
 | 4 | Apple ID | 免费账号即可。**建议专门注册一个小号**用于侧载 |
 | 5 | Wi-Fi | 手机和电脑连**同一个** Wi-Fi。蜂窝网络不行——SideStore 依赖设备内的本地 VPN 通信 |
-| 6 | 汉唐中医 IPA | 从 [Releases](https://github.com/jangviktor-web/nihaixia-app/releases/tag/v1.11.35) 下载 `app-1.11.35-8048-unsigned.ipa`（约 27 MB） |
+| 6 | 子午中医 IPA | 从 [Releases](https://github.com/jangviktor-web/nihaixia-app/releases/tag/v1.11.35) 下载 `app-1.11.35-8048-unsigned.ipa`（约 27 MB） |
 
 ---
 
@@ -109,13 +109,13 @@ SideStore 靠设备内的一条本地回环与系统服务通信，**安装、�
 
 ---
 
-## 第六步：安装汉唐中医
+## 第六步：安装子午中医
 
 1. 用 iPhone 的 Safari 打开 [Release 页面](https://github.com/jangviktor-web/nihaixia-app/releases/tag/v1.11.35)，下载 `app-1.11.35-8048-unsigned.ipa`
 2. 文件会存到「文件」App 的「下载」里
 3. 打开 SideStore → **My Apps** → 左上角 **「+」**
 4. 选择刚才下载的 IPA，等待签名安装完成
-5. 回桌面点开「汉唐中医」
+5. 回桌面点开「子午中医」
 
 **首次启动如果提示「未受信任的开发者」**，回第三步重新信任一次即可。
 
@@ -162,7 +162,7 @@ SideStore 里每个 App 右侧都有剩余天数，看到变成 7 DAYS 就成功
 **Q：只能装 3 个 App？**
 免费 Apple ID 有 3 个 App 上限。想装更多可以用 LiveContainer（在容器里运行 App，不占名额），教程见 [LiveContainer 仓库](https://github.com/LiveContainer/LiveContainer)。
 
-**Q：汉唐中医的数据会丢吗？**
+**Q：子午中医的数据会丢吗？**
 卸载 App 会丢（数据存在 App 沙盒内）。仅证书过期不会丢，续签后数据还在。**建议定期用 App 内的导出功能备份笔记。**
 
 **Q：会被封号吗？**

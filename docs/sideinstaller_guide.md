@@ -1,4 +1,4 @@
-# 用 SideInstaller 在 iPhone 上安装汉唐中医（免电脑）
+# 用 SideInstaller 在 iPhone 上安装子午中医（免电脑）
 
 > 适用：iOS 27 及以上**完全不需要电脑** ｜ iOS 17.4–26.7 需要电脑配一次对 ｜ iOS 17.4 以下不支持
 > 更新：2026-12-11 ｜ 依据 [SideInstaller 官方仓库](https://github.com/FrizzleM/SideInstaller)与 [官网安装页](https://sideinstaller.net/install.html)（v2.5.0，2026-12-10）
@@ -45,7 +45,7 @@ SideStore 一直有个门槛：**必须先用电脑**把它装进 iPhone。很�
 2. **WireGuard**（App Store 免费）—— 用来做本地回环
 3. Wi-Fi（签名全程必须连 Wi-Fi，蜂窝不行）
 4. 你的 Apple ID（建议用闲置小号）
-5. 汉唐中医 IPA：[从 Release 下载](https://github.com/jangviktor-web/nihaixia-app/releases/download/v1.11.35/app-1.11.35-8048-unsigned.ipa)
+5. 子午中医 IPA：[从 Release 下载](https://github.com/jangviktor-web/nihaixia-app/releases/download/v1.11.35/app-1.11.35-8048-unsigned.ipa)
 
 ### 第一步：配置 Loopback
 
@@ -131,13 +131,13 @@ curl -fsSL https://raw.githubusercontent.com/FrizzleM/siboot/main/ashell/install
 
 ---
 
-## 装汉唐中医
+## 装子午中医
 
 SideInstaller 和 SideStore 都能装 IPA。两种方式：
 
 ### 方式一：一键链接（最省事）
 
-在 iPhone 的 Safari 里打开这个链接，会把汉唐中医的 IPA 交给 SideInstaller 安装：
+在 iPhone 的 Safari 里打开这个链接，会把子午中医的 IPA 交给 SideInstaller 安装：
 
 ```
 https://sideinstaller.net/open.html?url=https%3A%2F%2Fgithub.com%2Fjangviktor-web%2Fnihaixia-app%2Freleases%2Fdownload%2Fv1.11.35%2Fapp-1.11.35-8048-unsigned.ipa

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 0 1600 720" role="img" aria-label="汉唐中医 · 六经辨证经方助手">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 0 1600 720" role="img" aria-label="子午中医 · 六经辨证经方助手">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#1a1007"/>
@@ -40,7 +40,7 @@
   <text x="800" y="242" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="19" letter-spacing="5" fill="#e5c08d">基于倪海厦《人纪》体系</text>
 
   <!-- title -->
-  <text x="800" y="382" text-anchor="middle" font-family="'KaiTi','STKaiti','SimSun',serif" font-size="96" letter-spacing="16" fill="#f7ecdd">汉唐中医</text>
+  <text x="800" y="382" text-anchor="middle" font-family="'KaiTi','STKaiti','SimSun',serif" font-size="96" letter-spacing="16" fill="#f7ecdd">子午中医</text>
 
   <line x1="762" y1="418" x2="838" y2="418" stroke="#c99353" stroke-width="2" stroke-opacity="0.7"/>
 

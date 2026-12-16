@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="120" src="docs/images/logo.webp" alt="Hantang TCM Logo">
+<img width="120" src="docs/images/logo.webp" alt="Ziwu TCM Logo">
 
-# Hantang TCM · Ni Haixia Six-Meridian Pattern Differentiation · AI Diagnosis Assistant
+# Ziwu TCM · Ni Haixia Six-Meridian Pattern Differentiation · AI Diagnosis Assistant
 
 **An offline-first, completely free app for learning TCM classical formulas and assisted diagnosis, faithfully recreating Ni Haixia's Renji lecture series system**
 
@@ -34,7 +34,7 @@ Offline-first · All data on-device · No sign-up · Ready out of the box (fully
 
 > "TCM is simple: it is just Yin and Yang, Qi and Blood. Once you understand that, everything falls into place." — Ni Haixia
 
-**Hantang TCM** is a TCM classical-formula assistant built on the theoretical foundation of Ni Haixia's Renji lecture series (Shang Han Lun, Jin Gui Yao Lue, Huangdi Neijing, Zhenjiu Dacheng, Shennong Bencao Jing). It engineers the classical Six-Meridian pattern differentiation system to help you:
+**Ziwu TCM** is a TCM classical-formula assistant built on the theoretical foundation of Ni Haixia's Renji lecture series (Shang Han Lun, Jin Gui Yao Lue, Huangdi Neijing, Zhenjiu Dacheng, Shennong Bencao Jing). It engineers the classical Six-Meridian pattern differentiation system to help you:
 
 - **Evidence-based pattern differentiation**: Taking the Six Meridians as the framework and layering in Jin Gui Yao Lue pattern-family differentiation, guided intake automatically derives the pattern and the principal formula;
 - **Instant lookup**: Formulas, materia medica, acupoints, acupuncture prescriptions, case records, and the classic texts are all bundled offline and searchable anytime, anywhere;
@@ -418,7 +418,7 @@ From left to right: ① **Daily Chinese almanac · Zodiac clash** — the day's 
 
 ## 📱 Download and Install
 
-> **Hantang TCM nihaixia‑app**
+> **Ziwu TCM ziwu-app**
 > Core features fully offline ｜ No sign-up ｜ Android 7.0+
 > "Ask Master Ni AI" is **optional**: you supply the endpoint and key yourself, it is **off by default**, and when off the app makes no network requests (see [PRIVACY.md](PRIVACY.md))
 > Universal APK about 82MB, per-architecture builds 34–38MB
@@ -898,7 +898,7 @@ no medical history or diagnosis records, and the API key stays in local SQLite. 
 
 ## 🤝 Contributing
 
-Thanks for your interest in Hantang TCM! We welcome all forms of high-quality contributions.
+Thanks for your interest in Ziwu TCM! We welcome all forms of high-quality contributions.
 
 ### Code of Conduct
 
