@@ -13,6 +13,7 @@
 # 用法：
 #   ./tool/web_preview.sh start     启动预览服务（80 + 8080 双端口）
 #   ./tool/web_preview.sh stop      停止预览服务
+#   ./tool/web_preview.sh restart   重启预览服务（stop + start）
 #   ./tool/web_preview.sh status    查看服务与端口状态
 #   ./tool/web_preview.sh rebuild   重新构建 web（约 50s）并确保服务在跑
 #   ./tool/web_preview.sh build     仅构建 web
@@ -56,13 +57,15 @@ start_port() {
     return 1
   fi
   # setsid 脱离会话 —— 这是进程不被系统回收的关键
+  # 用 --directory 指定根目录，避免 cd 子 shell 残留导致调用方管道卡住
   if [ "$port" -lt 1024 ]; then
-    (cd "$WEB_DIR" && sudo -n setsid nohup python3 -m http.server "$port" --bind 0.0.0.0 \
-        > "$log" 2>&1 < /dev/null &)
+    sudo -n setsid python3 -m http.server "$port" --bind 0.0.0.0 --directory "$WEB_DIR" \
+      >> "$log" 2>&1 < /dev/null &
   else
-    (cd "$WEB_DIR" && setsid nohup python3 -m http.server "$port" --bind 0.0.0.0 \
-        > "$log" 2>&1 < /dev/null &)
+    setsid python3 -m http.server "$port" --bind 0.0.0.0 --directory "$WEB_DIR" \
+      >> "$log" 2>&1 < /dev/null &
   fi
+  disown 2>/dev/null || true
   sleep 1.5
   if port_listening "$port"; then
     ok "端口 $port 已启动 (pid $(port_pids "$port" | tr '\n' ' '))"
@@ -108,13 +111,20 @@ cmd_stop() {
       continue
     fi
     if [ "$port" -lt 1024 ]; then
-      sudo -n pkill -9 -f "http.server $port --bind" 2>/dev/null \
+      # [h] 写法避免 pkill 匹配到自身命令行
+      sudo -n pkill -9 -f "[h]ttp.server $port --bind" 2>/dev/null \
         && ok "已停止端口 $port" || err "停止端口 $port 失败（需要 sudo 权限）"
     else
-      pkill -9 -f "http.server $port --bind" 2>/dev/null \
+      pkill -9 -f "[h]ttp.server $port --bind" 2>/dev/null \
         && ok "已停止端口 $port" || err "停止端口 $port 失败"
     fi
   done
+}
+
+cmd_restart() {
+  cmd_stop
+  sleep 1
+  cmd_start
 }
 
 cmd_status() {
@@ -157,6 +167,7 @@ cmd_logs() {
 case "${1:-start}" in
   start)   cmd_start ;;
   stop)    cmd_stop ;;
+  restart) cmd_restart ;;
   status)  cmd_status ;;
   build)   cmd_build ;;
   rebuild) cmd_rebuild ;;
