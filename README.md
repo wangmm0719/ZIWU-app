@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="120" src="docs/images/logo.webp" alt="子午中医 Logo">
+<img width="420" src="docs/images/logo.webp" alt="子午中医 Logo">
 
 # 子午中医 · 倪海厦六经辨证中医 AI 诊断助手
 

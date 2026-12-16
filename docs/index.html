@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://cdn.jsdelivr.net/gh/wangmm0719/ZIWU-app@main/docs/images/screenshot_v1127_folk_tools.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://wangmm0719.github.io/ZIWU-app/">
-<link rel="icon" type="image/webp" href="images/logo.webp">
+<link rel="icon" type="image/png" href="images/favicon.png">
 <style>
   :root{
     --bg:#faf7f1; --card:#fffdf8; --ink:#241a12; --muted:#6b5d4f;
@@ -48,7 +48,7 @@
   }
   .nav-inner{display:flex;align-items:center;gap:20px;height:60px}
   .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.5px}
-  .brand img{width:28px;height:28px;border-radius:8px}
+  .brand img{height:34px;width:auto;display:block}
   .nav-links{margin-left:auto;display:flex;gap:22px;font-size:15px;color:var(--muted)}
   .nav-links a:hover{color:var(--brand)}
   .nav-cta{
@@ -67,9 +67,9 @@
       var(--bg);
   }
   .hero .logo{
-    width:88px;height:88px;border-radius:24px;margin:0 auto 22px;
-    box-shadow:var(--shadow); border:1px solid var(--line);
+    width:min(430px,76vw);height:auto;margin:0 auto 22px;display:block;
   }
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
   .eyebrow{
     display:inline-block;font-size:13px;letter-spacing:2px;color:var(--brand);
     border:1px solid color-mix(in srgb,var(--brand) 35%,transparent);
@@ -216,7 +216,7 @@
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a class="brand" href="#top"><img src="images/logo.webp" alt="子午中医">子午中医</a>
+    <a class="brand" href="#top"><img src="images/logo.webp" alt="子午中医"></a>
     <nav class="nav-links" aria-label="主导航">
       <a href="#features">功能</a>
       <a href="#classics">经典</a>
@@ -233,9 +233,9 @@
 
   <section class="hero">
     <div class="wrap">
-      <img class="logo" src="images/logo.webp" alt="子午中医 Logo" width="88" height="88">
+      <img class="logo" src="images/logo.webp" alt="子午中医 Logo" width="430" height="157">
       <div class="eyebrow">基于倪海厦《人纪》体系 · v1.12.0</div>
-      <h1 class="serif">子午中医</h1>
+      <h1 class="serif sr-only">子午中医</h1>
       <p class="lead">
         把六经辨证做成可以随身查、随时问的离线工具。<b>322 首经方、465 味本草、408 穴针灸、1257 例医案</b>，
         以及伤寒、金匮、内经与《针灸大成》的原文全文检索——不联网，不注册，数据不出本机。

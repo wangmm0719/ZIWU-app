@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="120" src="docs/images/logo.webp" alt="Ziwu TCM Logo">
+<img width="420" src="docs/images/logo.webp" alt="Ziwu TCM Logo">
 
 # Ziwu TCM · Ni Haixia Six-Meridian Pattern Differentiation · AI Diagnosis Assistant
 

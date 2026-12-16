@@ -44,7 +44,7 @@
    - 注册 Apple Developer Program（$99/年）；
    - 创建 App ID、Distribution 证书、Provisioning Profile；
    - 推荐 **Fastlane Match** 或 **Codemagic** 托管证书，避免团队私钥混乱。
-3. **图标 / 启动屏**：复用现有 `docs/images/logo.jpg` 生成 `AppIcon`，配置 LaunchScreen Storyboard。
+3. **图标 / 启动屏**：复用现有 `design/logo/1.png` 生成 `AppIcon`，配置 LaunchScreen Storyboard。
 4. **权限 `Info.plist`**：本 App 纯本地、无相机/定位，仅需 `share_plus` 系统分享；无需申请敏感权限，降低审核摩擦。
 5. **遵循 HIG**：SF 字体、安全区（`SafeArea` 已覆盖）、大标题导航、右滑返回手势。
 
