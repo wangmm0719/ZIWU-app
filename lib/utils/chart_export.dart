@@ -158,9 +158,9 @@ class _ChartExportPageState extends State<ChartExportPage> {
                     child: RepaintBoundary(
                       key: _captureKey,
                       child: Material(
-                        color: Colors.white,
+                        color: const Color(0xFFFFFFFF),
                         child: DefaultTextStyle(
-                          style: const TextStyle(color: Color(0xFF1F1B16)),
+                          style: const TextStyle(color: Color(0xFF17202B)),
                           child: widget.content,
                         ),
                       ),

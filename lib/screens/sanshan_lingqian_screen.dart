@@ -3,6 +3,7 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 
 import '../data/sanshan_lingqian_data.dart';
+import '../theme/app_colors.dart';
 
 /// 三山国王灵签 —— 广东揭西三山国王祖庙传承 92 签。
 ///
@@ -189,7 +190,7 @@ class _SignCard extends StatelessWidget {
                   padding:
                       const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
                   decoration: BoxDecoration(
-                    color: _luckColor(sign.luck, cs),
+                    color: _luckColor(sign.luck, context),
                     borderRadius: BorderRadius.circular(6),
                   ),
                   child: Text(
@@ -239,7 +240,7 @@ class _SignRow extends StatelessWidget {
       child: ListTile(
         leading: CircleAvatar(
           radius: 16,
-          backgroundColor: _luckColor(sign.luck, cs),
+          backgroundColor: _luckColor(sign.luck, context),
           child: Text(
             '${sign.id}',
             style: TextStyle(
@@ -269,9 +270,12 @@ class _SignRow extends StatelessWidget {
   }
 }
 
-Color _luckColor(LingqianLuck luck, ColorScheme cs) => switch (luck) {
-      LingqianLuck.daJi => Colors.green.shade700,
-      LingqianLuck.ping => cs.primary,
-      LingqianLuck.xiong => Colors.red.shade700,
-      LingqianLuck.pingAn => Colors.teal.shade700,
-    };
+Color _luckColor(LingqianLuck luck, BuildContext context) {
+  final c = context.colors;
+  return switch (luck) {
+    LingqianLuck.daJi => c.success,
+    LingqianLuck.ping => c.primary,
+    LingqianLuck.xiong => c.danger,
+    LingqianLuck.pingAn => c.info,
+  };
+}

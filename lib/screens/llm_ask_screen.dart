@@ -891,9 +891,9 @@ class _SessionsSheetState extends State<_SessionsSheet> {
               child: _loading
                   ? const Center(child: CircularProgressIndicator())
                   : _sessions.isEmpty
-                      ? const Center(
+                      ? Center(
                           child: Text('还没有历史会话',
-                              style: TextStyle(color: Colors.grey)))
+                              style: TextStyle(color: cs.onSurfaceVariant)))
                       : ListView(
                           children: [
                             for (final g in _groupOrder)

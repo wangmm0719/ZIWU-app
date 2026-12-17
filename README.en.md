@@ -4,56 +4,97 @@
 
 # Ziwu TCM · Ni Haixia Six-Meridian Pattern Differentiation · AI Diagnosis Assistant
 
-**An offline-first, completely free app for learning TCM classical formulas and assisted diagnosis, faithfully recreating Ni Haixia's Renji lecture series system**
+**Offline-first · Completely free · All data on-device · No sign-up**
 
-**🤖 Ask Master Ni AI (optional) | on-device lecture retrieval + your own model, so the lectures can answer back**
-
-Offline-first · All data on-device · No sign-up · Ready out of the box (fully offline unless AI is enabled)
+A TCM classical-formula learning and assisted pattern-differentiation tool rooted in Ni Haixia's Renji system  
+Turning classical Six-Meridian differentiation into an offline companion you can consult anytime, anywhere
 
 [简体中文](README.md) · [繁體中文](README.zh-Hant.md) · **English**
 
-
-[![Release](https://img.shields.io/github/v/release/wangmm0719/ZIWU-app?style=for-the-badge&color=green&label=%F0%9F%93%A5%20Download)](https://github.com/wangmm0719/ZIWU-app/releases/latest)
+[![Release](https://img.shields.io/github/v/release/wangmm0719/ZIWU-app?style=for-the-badge&color=274C77&label=%F0%9F%93%A5%20Download)](https://github.com/wangmm0719/ZIWU-app/releases/latest)
 [![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3.x-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev)
-[![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)]()
+[![Android](https://img.shields.io/badge/Android-7.0%2B-274C77?style=for-the-badge&logo=android&logoColor=white)]()
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue?style=for-the-badge)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/wangmm0719/ZIWU-app?style=for-the-badge&color=yellow)](https://github.com/wangmm0719/ZIWU-app/stargazers)
+[![Stars](https://img.shields.io/github/stars/wangmm0719/ZIWU-app?style=for-the-badge&color=8A6A2F)](https://github.com/wangmm0719/ZIWU-app/stargazers)
 
 <br/>
 
-**[🌐 Web Version](#user-content-online-web)** · **[🤖 Ask Master Ni AI · Free API](#user-content-ask-nishi-ai)** · **[📥 Download APK](#-download-and-install)** · **[📖 Quick Start](#-quick-start)** · **[🏗️ Technical Architecture](#️-technical-architecture)** · **[🗺️ Roadmap](#️-roadmap)** · **[🤝 Contributing](#️-contributing)** · **[📄 Open Source License](#-open-source-license)**
+**[🧭 Positioning](#positioning)** · **[🌐 Web Version](#web-version)** · **[🤖 Ask Master Ni AI](#ask-nishi-ai)** · **[📥 Download](#download-and-install)** · **[🚀 Quick Start](#quick-start)** · **[🏗️ Architecture](#technical-architecture)** · **[⚠️ Notes](#notes)** · **[📄 License](#open-source-license)**
 
 </div>
 
 ---
 
-## 📖 Project Overview
+<a name="positioning"></a>
+
+## 🧭 Positioning
 
 > "TCM is simple: it is just Yin and Yang, Qi and Blood. Once you understand that, everything falls into place." — Ni Haixia
 
-**Ziwu TCM** is a TCM classical-formula assistant built on the theoretical foundation of Ni Haixia's Renji lecture series (Shang Han Lun, Jin Gui Yao Lue, Huangdi Neijing, Zhenjiu Dacheng, Shennong Bencao Jing). It engineers the classical Six-Meridian pattern differentiation system to help you:
+**Ziwu TCM** is a newly released TCM classical-formula learning and assisted pattern-differentiation tool. Built on the theoretical foundation of Ni Haixia's *Renji* series — Shang Han Lun, Jin Gui Yao Lue, Huangdi Neijing, Zhenjiu Dacheng and Shennong Bencao Jing — it engineers the classical Six-Meridian pattern differentiation system, sentence by sentence, into a mobile app.
 
-- **Evidence-based pattern differentiation**: Taking the Six Meridians as the framework and layering in Jin Gui Yao Lue pattern-family differentiation, guided intake automatically derives the pattern and the principal formula;
-- **Instant lookup**: Formulas, materia medica, acupoints, acupuncture prescriptions, case records, and the classic texts are all bundled offline and searchable anytime, anywhere;
-- **Traceable sources**: 1257 of Master Ni's case records are bidirectionally linked with formulas, so the pattern-differentiation reasoning can be traced back;
-- **Broader literacy**: Huangdi Neijing knowledge cards and folk-culture tools such as Zi Wei Dou Shu, Yi Jing, and the Four Pillars build a complete view of traditional Chinese culture.
+It is not yet another generic TCM knowledge app. It is designed around one clear clinical path: **from intake to pattern differentiation, from pattern to formula-pattern, from formula-pattern back to the original text**. Open it and you can sort symptoms along the Six Meridians; check every formula's composition, dosage, decoction and contraindications; trace the source of a line of reasoning through clauses and case records; and, once you connect your own model, let Master Ni's lectures answer your questions.
 
-### Core Value Proposition
+Ziwu TCM holds three principles:
 
-| Dimension | Description |
+- **Grounded in the classics**: formulas, clauses, case records and lecture notes all come from the offline knowledge base, with traceable sources and no fabricated wording;
+- **Works offline**: every capability runs on-device by default; your data stays on your device, and the app works without a network;
+- **Assist, not replace**: all pattern-differentiation and formula results are for study and reference only, and never replace a licensed physician's diagnosis and treatment.
+
+---
+
+## 💎 Core Value
+
+| Dimension | What we do |
 |:---|:---|
-| 🔒 **Offline-first** | All knowledge bases are bundled into the app; it works without a network, and private data never leaves the device |
-| 📚 **Faithful to the classics** | Strictly follows Master Ni's stance that "raw Fuzi and prepared Fuzi cannot substitute for each other"; Fuzi is split according to the system, with zero broken links in formula compositions |
-| 🧠 **Engine-driven** | A custom Six-Meridian pattern differentiation state machine plus a dual-track differentiation tree reaches 322 formulas, with verifiable diagnostic logic |
-| 🆓 **Completely free** | Apache 2.0 open-source license, no ads, no in-app purchases, no tracking |
-| 🧪 **Guarded by tests** | Key pattern-differentiation paths and filtering logic all have regression tests; every fix ships with a test to prevent regressions |
+| 🔒 **Offline-first** | Every knowledge base is bundled into the app and works without a network; diagnosis history, bookmarks and conversations live in on-device SQLite — private data never leaves your device |
+| 📚 **Faithful to the classics** | Strictly follows Master Ni's stance that "raw Fuzi and prepared Fuzi cannot substitute for each other"; Fuzi is split by system; 394 Shang Han Lun clauses and 433 Jin Gui Yao Lue chapters are split to clause level with zero broken formula links |
+| 🧠 **Engine-driven** | A custom Six-Meridian pattern differentiation state machine plus a dual-track differentiation tree; differentiation rules expanded to 230, 322 formulas reachable, with verifiable reasoning |
+| 🧑‍⚕️ **Patient language** | 170 formulas are given a "what the patient would say" oral profile, translating classical text back into plain bedside speech that you can check line by line; modern words like "aversion to cold" or "aversion to wind" can still recall classical formulas |
+| 🆓 **Completely free** | Apache 2.0 open source, no ads, no in-app purchases, no tracking; the optional AI feature supports free models that set up in 5 minutes |
+| 🧪 **Guarded by tests** | Key differentiation paths, filtering logic and rendering layouts all have regression tests; every fix ships with a test to prevent regressions |
 
 <img width="100%" src="docs/images/readme_features.svg" alt="Core capabilities: Six-Meridian pattern differentiation, 322 classical formulas, 465 materia medica, 401 acupoints, 1327 classic entries, 1257 case records">
 
 ---
 
+## 🎯 Use Cases
+
+**TCM learners and students**
+Organize clauses and formula-patterns of Shang Han Lun and Jin Gui Yao Lue along the Six-Meridian framework; look up complete data for 322 classical formulas, 465 herbs and 401 acupoints; understand the clinical meaning of classical text through "what the patient would say".
+
+**Practicing TCM physicians (as reference)**
+Quickly compare key Six-Meridian signs and differentiation points before intake; double-check formula composition, dosage conversion, decoction and contraindications before prescribing; cross-reference 1257 case records of similar pathomechanism and prescription thinking.
+
+**Classical-formula enthusiasts and self-learners**
+Even without a TCM background, guided intake, symptom self-check and plain explanations help you build a basic understanding of Six-Meridian differentiation; the "healthy baseline" and "eight-dimension true/false cold-heat method" help you judge whether medication is really needed.
+
+**Traditional culture researchers**
+Five Movements and Six Qi, Midnight-Noon Ebb-Flow, Zi Wei Dou Shu, Four Pillars, Yi Jing and Liu Yao are presented independently as **folk-culture references**, clearly separated from medical modules, for understanding the systems and usage of traditional arts.
+
+**Developers and contributors**
+A clear engine / data / UI layering, semantic design tokens, 100+ test files and GitHub Actions automated releases make it a good sample for Flutter offline knowledge apps and a project to build together.
+
+---
+
+## 🎬 Demo Video
+
+| Ask Master Ni AI · Migraine | Ask Master Ni AI · Abdominal pain | Formulas and clauses |
+| :---: | :---: | :---: |
+| ![Migraine consultation](docs/demo-1.webp) | ![Abdominal pain consultation](docs/demo-2.webp) | ![Formulas and clauses](docs/demo-3.webp) |
+| Classical text · Lingshu | Knowledge base · Tools | Mei Hua Yi Shu · Hexagram reading |
+| ![Lingshu text](docs/demo-4.webp) | ![Knowledge base tools](docs/demo-5.webp) | ![Mei Hua Yi Shu](docs/demo-6.webp) |
+
+[🎬 Play the full video (2 min 35 s)](https://wangmm0719.github.io/ZIWU-app/demo.mp4)
+
+> A 2 min 35 s recording: Ask Master Ni AI answers "what to do for migraine" (Shaoyang meridian · Xiao Chai Hu Tang), linked case record (raw Fuzi), and Yi Jing hexagram reading.
+
+---
+
 <a name="online-web"></a>
+
+<a name="web-version"></a>
 
 ## 🌐 Web version: no install, just open it
 
@@ -126,6 +167,44 @@ instead of inventing an answer on Master Ni's behalf.
 
 Full configuration: [⚙️ Detailed Configuration, section 2](#️-detailed-configuration).
 Key signup paths, screenshots and common errors: [Free model configuration guide](docs/free_api_guide.md).
+
+---
+
+## ✨ Core Capabilities
+
+
+| Feature | Description | Data Scale |
+|:---|:---|:---:|
+| 🩺 **Six-Meridian pattern differentiation diagnosis** | Smart guided intake automatically determines Taiyang / Yangming / Shaoyang / Taiyin / Shaoyin / Jueyin and supports combined and concurrent diseases | 6 meridians |
+| 💬 **Patient colloquial profiles** | Classical clauses rendered as plain-language chief complaints, checkable line by line; modern symptom words also recall classical formulas | 170 formulas |
+| 📋 **Complete prescription generation** | Automatically shows composition, dosage, decoction and administration, and contraindications, and recommends classical-formula modifications | 23 rules |
+| 🔍 **Differential diagnosis** | Automatically compares the key differences between similar patterns to support precise pattern differentiation | 26 pairs |
+| 📚 **Formula quick reference** | Search + Six-Meridian filter + category filter, available offline | 322 formulas |
+| 🌿 **Herb quick reference** | Search + three filters (category / nature and flavor / meridian tropism), covering the full Shennong Bencao Jing; Fuzi is split into raw and prepared entries per Master Ni's system | 465 herbs |
+| 📍 **Acupuncture acupoint quick reference** | The fourteen meridians + extraordinary points, with location / needling / moxibustion / contraindications / clinical insights, and bidirectional acupoint ⇄ prescription links | 401 acupoints |
+| 💉 **Acupoint prescriptions · Through-needling** | 14 categories of acupuncture prescriptions (257 entries) + 31 through-needling point pairs; component acupoints are tappable | 14 categories |
+| ⏰ **Zi Wu Liu Zhu acupoint selection** | Enter a time to automatically compute the open acupoint | 361 acupoints |
+| 🔧 **Classical-formula dosage conversion** | Ancient units (liang / sheng / zhu) → modern grams | — |
+| 📖 **Huangdi Neijing** | Zang-Xiang cards + inspection / pulse diagnosis + 73-chapter reading library; 52 structured entries / 10 dimensions with six-field and tag cross-filtering | 73 chapters + 52 entries |
+| 📜 **Shang Han Lun · Jin Gui Yao Lue clause library** | 394 + 433 chapters broken down to clause level; formula / herb names jump to detail pages, and formula pages link back to source clauses | 827 clauses |
+| 📜 **Original classic texts** | 82 chapters of the Ling Shu + 339 chapters of the Ming-dynasty Zhenjiu Dacheng, with a searchable chapter table of contents, tappable formula / herb names, and a "Classics" group in global search that spans lecture transcripts and original texts | 421 chapters |
+| 📚 **Master Ni's case-record library** | 1257 searchable cases + a closed-door-course severe-case clinical module, with bidirectional case-record ↔ formula links | 1257 cases |
+| 🎲 **Six-Yao coin casting** | Cast three coins line by line; multiple changing lines automatically produce the transformed hexagram | Folk reference |
+| 📜 **Yi Jing sixty-four hexagrams** | Cast by time / numbers / manual selection; interprets the primary hexagram · changing lines · transformed hexagram · interlocking hexagram, with the Ren Jian Dao 64-hexagram lecture transcripts integrated | 64 hexagrams |
+| ☯️ **Four Pillars Ming Gua** | Innate / acquired hexagram calculation (Heaven-Earth number method), with Master Ni's Four Pillars Ming Gua lecture library | 64 hexagrams |
+| 🔮 **Zi Wei Dou Shu chart** | Visualizes the twelve palaces / major stars / four transformations / major-luck periods / annual charts, with all minor stars in Chinese, and supports True Solar Time + longitude; after casting, it generates an overall fortune / ten-year major luck / annual summary and gives health reminders from the annual Illness Palace (folk-culture reference) | 115 stars |
+| 📊 **Ba Zi detailed reading** | Shen Sha / structure / Day Master strength / five-element distribution / favorable and unfavorable gods, one-tap detailed reading | Folk reference |
+| 💾 **My Chart Library** | Zi Wei Dou Shu chart results can be named and saved, with list management, swipe-left to delete, and tap to review (birth data and city are refilled for recasting), avoiding repeated input | — |
+| 🍂 **Solar-term wellness section** | A standalone 24-solar-term section, each with health and wellness tips + Master Ni's solar-term analysis (non-original text marked [Inferred]), decoupled from the materia medica library | 24 solar terms |
+| 👆 **Daily Chinese almanac gestures** | Swipe up/down to change day and left/right to change month for easy one-handed browsing, with the date picker kept as a fallback | — |
+| 🔁 **Opposite-palace major-luck analysis** | When a major-luck palace is empty, major / malefic star hints from the opposite palace are attached automatically, visualizing the Zi Wei "borrowing stars to fill a palace" convention | — |
+| 🔔 **In-app updates** | One-tap check for new GitHub releases in Settings, with download and install support | — |
+| ⚙️ **Diagnosis settings** | Default gender / diagnosis detail level / auto-copy prescription, for a personalized intake experience | 3 items |
+| 💾 **Data management** | Clear history / export favorites / clear cache, full control over local data | — |
+| 🤖 **[Ask Master Ni AI (optional)](#user-content-ask-nishi-ai)** | On-device lecture retrieval, matched passages with sources sent to a model you configure; **off by default**, zero network traffic when off | 394 lectures |
+| 📝 **Symptom self-check** | One-page triage: cold/heat overview → advanced clues → eleven questions; three selections give a six-meridian / pattern / confidence conclusion | 11 questions |
+
+> **Special note**: The Zi Wei Dou Shu, Yi Jing, Four Pillars, and Six-Yao modules are **traditional Chinese folk-culture references**, not for medical diagnosis, and are clearly separated from the classical-formula medical modules in both UI and wording.
 
 ---
 
@@ -374,225 +453,94 @@ From left to right: ① **Daily Chinese almanac · Zodiac clash** — the day's 
 
 ---
 
-## ✨ Core Features and Highlights
+<a name="download-and-install"></a>
 
-| Feature | Description | Data Scale |
-|:---|:---|:---:|
-| 🩺 **Six-Meridian pattern differentiation diagnosis** | Smart guided intake automatically determines Taiyang / Yangming / Shaoyang / Taiyin / Shaoyin / Jueyin and supports combined and concurrent diseases | 6 meridians |
-| 💬 **Patient colloquial profiles** | Classical clauses rendered as plain-language chief complaints, checkable line by line; modern symptom words also recall classical formulas | 170 formulas |
-| 📋 **Complete prescription generation** | Automatically shows composition, dosage, decoction and administration, and contraindications, and recommends classical-formula modifications | 23 rules |
-| 🔍 **Differential diagnosis** | Automatically compares the key differences between similar patterns to support precise pattern differentiation | 26 pairs |
-| 📚 **Formula quick reference** | Search + Six-Meridian filter + category filter, available offline | 322 formulas |
-| 🌿 **Herb quick reference** | Search + three filters (category / nature and flavor / meridian tropism), covering the full Shennong Bencao Jing; Fuzi is split into raw and prepared entries per Master Ni's system | 465 herbs |
-| 📍 **Acupuncture acupoint quick reference** | The fourteen meridians + extraordinary points, with location / needling / moxibustion / contraindications / clinical insights, and bidirectional acupoint ⇄ prescription links | 401 acupoints |
-| 💉 **Acupoint prescriptions · Through-needling** | 14 categories of acupuncture prescriptions (257 entries) + 31 through-needling point pairs; component acupoints are tappable | 14 categories |
-| ⏰ **Zi Wu Liu Zhu acupoint selection** | Enter a time to automatically compute the open acupoint | 361 acupoints |
-| 🔧 **Classical-formula dosage conversion** | Ancient units (liang / sheng / zhu) → modern grams | — |
-| 📖 **Huangdi Neijing** | Zang-Xiang cards + inspection / pulse diagnosis + 73-chapter reading library; 52 structured entries / 10 dimensions with six-field and tag cross-filtering | 73 chapters + 52 entries |
-| 📜 **Shang Han Lun · Jin Gui Yao Lue clause library** | 394 + 433 chapters broken down to clause level; formula / herb names jump to detail pages, and formula pages link back to source clauses | 827 clauses |
-| 📜 **Original classic texts** | 82 chapters of the Ling Shu + 339 chapters of the Ming-dynasty Zhenjiu Dacheng, with a searchable chapter table of contents, tappable formula / herb names, and a "Classics" group in global search that spans lecture transcripts and original texts | 421 chapters |
-| 📚 **Master Ni's case-record library** | 1257 searchable cases + a closed-door-course severe-case clinical module, with bidirectional case-record ↔ formula links | 1257 cases |
-| 🎲 **Six-Yao coin casting** | Cast three coins line by line; multiple changing lines automatically produce the transformed hexagram | Folk reference |
-| 📜 **Yi Jing sixty-four hexagrams** | Cast by time / numbers / manual selection; interprets the primary hexagram · changing lines · transformed hexagram · interlocking hexagram, with the Ren Jian Dao 64-hexagram lecture transcripts integrated | 64 hexagrams |
-| ☯️ **Four Pillars Ming Gua** | Innate / acquired hexagram calculation (Heaven-Earth number method), with Master Ni's Four Pillars Ming Gua lecture library | 64 hexagrams |
-| 🔮 **Zi Wei Dou Shu chart** | Visualizes the twelve palaces / major stars / four transformations / major-luck periods / annual charts, with all minor stars in Chinese, and supports True Solar Time + longitude; after casting, it generates an overall fortune / ten-year major luck / annual summary and gives health reminders from the annual Illness Palace (folk-culture reference) | 115 stars |
-| 📊 **Ba Zi detailed reading** | Shen Sha / structure / Day Master strength / five-element distribution / favorable and unfavorable gods, one-tap detailed reading | Folk reference |
-| 💾 **My Chart Library** | Zi Wei Dou Shu chart results can be named and saved, with list management, swipe-left to delete, and tap to review (birth data and city are refilled for recasting), avoiding repeated input | — |
-| 🍂 **Solar-term wellness section** | A standalone 24-solar-term section, each with health and wellness tips + Master Ni's solar-term analysis (non-original text marked [Inferred]), decoupled from the materia medica library | 24 solar terms |
-| 👆 **Daily Chinese almanac gestures** | Swipe up/down to change day and left/right to change month for easy one-handed browsing, with the date picker kept as a fallback | — |
-| 🔁 **Opposite-palace major-luck analysis** | When a major-luck palace is empty, major / malefic star hints from the opposite palace are attached automatically, visualizing the Zi Wei "borrowing stars to fill a palace" convention | — |
-| 🔔 **In-app updates** | One-tap check for new GitHub releases in Settings, with download and install support | — |
-| ⚙️ **Diagnosis settings** | Default gender / diagnosis detail level / auto-copy prescription, for a personalized intake experience | 3 items |
-| 💾 **Data management** | Clear history / export favorites / clear cache, full control over local data | — |
-| 🤖 **[Ask Master Ni AI (optional)](#user-content-ask-nishi-ai)** | On-device lecture retrieval, matched passages with sources sent to a model you configure; **off by default**, zero network traffic when off | 394 lectures |
-| 📝 **Symptom self-check** | One-page triage: cold/heat overview → advanced clues → eleven questions; three selections give a six-meridian / pattern / confidence conclusion | 11 questions |
+## 📥 Download and Install
 
-> **Special note**: The Zi Wei Dou Shu, Yi Jing, Four Pillars, and Six-Yao modules are **traditional Chinese folk-culture references**, not for medical diagnosis, and are clearly separated from the classical-formula medical modules in both UI and wording.
-
----
-
-## 📱 Download and Install
-
-> **Ziwu TCM ziwu-app**
-> Core features fully offline ｜ No sign-up ｜ Android 7.0+
-> "Ask Master Ni AI" is **optional**: you supply the endpoint and key yourself, it is **off by default**, and when off the app makes no network requests (see [PRIVACY.md](PRIVACY.md))
-> Universal APK about 82MB, per-architecture builds 34–38MB
-> Since V1.11.9, builds and releases are automated by GitHub Actions; pushing a `v*` tag produces the packages
-> **Last updated: 2026-11-15 (v1.11.33)**
+> **Ziwu TCM · ZIWU-app**
+> Core features fully offline | No sign-up | Android 7.0+
+> "Ask Master Ni AI" is **optional**: you supply the endpoint and key, **disabled by default**, with zero network requests when off (see [PRIVACY.md](PRIVACY.md))
+> Universal APK ~82MB, per-ABI builds 34–38MB
+> Since V1.11.9, built and released automatically by GitHub Actions — push a `v*` tag and packages are produced
+> **Current version: v1.12.0**
 
 > [!TIP]
-> **💰 Free API · enable "Ask Master Ni AI" in 5 minutes**
-> Zhipu, InternLM and Agnes all offer free models — pick one and pay nothing.
-> Recommended order and field-by-field steps: **[Free model configuration guide](docs/free_api_guide.md)**.
-> How it works and its privacy boundary: **[🤖 Ask Master Ni AI](#user-content-ask-nishi-ai)**.
+> **💰 Free API · Enable Ask Master Ni AI in 5 minutes**
+> Zhipu / SHUSHU / Agnes all offer free models — pick any one, **no payment needed**. For the recommended order and step-by-step instructions see **[Free Model Configuration Guide](docs/free_api_guide.md)**; for principles and privacy boundaries see **[🤖 Ask Master Ni AI](#ask-nishi-ai)**.
 
-> 🌐 No APK? **[Try the web version — no install →](#user-content-online-web)**
+> 🌐 Don't want an APK? **[Try the web version — no install →](#web-version)**
 
-### 📥 Method 1: Download Prebuilt APK (V1.12.0)
+### 📥 Method 1: Download Prebuilt APK (v1.12.0)
 
-[![📦 Universal APK](https://img.shields.io/badge/📦%20Universal%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wangmm0719/ZIWU-app/releases/download/v1.12.0/app-release.apk)
+[![📦 Universal APK](https://img.shields.io/badge/📦%20Universal%20APK-274C77?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wangmm0719/ZIWU-app/releases/download/v1.12.0/app-release.apk)
 &nbsp;&nbsp;
-[![📦 arm64‑v8a APK](https://img.shields.io/badge/📦%20arm64‑v8a%20APK-0284CC?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wangmm0719/ZIWU-app/releases/download/v1.12.0/app-arm64-v8a-release.apk)
+[![📦 arm64‑v8a APK](https://img.shields.io/badge/📦%20arm64‑v8a%20APK-2E6F8E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wangmm0719/ZIWU-app/releases/download/v1.12.0/app-arm64-v8a-release.apk)
 &nbsp;&nbsp;
-[![📦 armeabi‑v7a APK](https://img.shields.io/badge/📦%20armeabi‑v7a%20APK-9C27B0?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wangmm0719/ZIWU-app/releases/download/v1.12.0/app-armeabi-v7a-release.apk)
+[![📦 armeabi‑v7a APK](https://img.shields.io/badge/📦%20armeabi‑v7a%20APK-6D4FA0?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wangmm0719/ZIWU-app/releases/download/v1.12.0/app-armeabi-v7a-release.apk)
 &nbsp;&nbsp;
-[![📦 x86_64 Emulator APK](https://img.shields.io/badge/📦%20x86_64%20Emulator%20APK-1565C0?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wangmm0719/ZIWU-app/releases/download/v1.12.0/app-x86_64-release.apk)
+[![📦 x86_64 Emulator APK](https://img.shields.io/badge/📦%20x86_64%20Emulator%20APK-445F7A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wangmm0719/ZIWU-app/releases/download/v1.12.0/app-x86_64-release.apk)
 
-| Package | Recommended for |
+| Package | Devices |
 |:---|:---|
-| Universal | All architectures; pick this if unsure |
-| arm64‑v8a | Newer 64-bit phones, smaller |
+| Universal | All architectures — pick this if unsure |
+| arm64‑v8a | Modern 64-bit phones, smaller size |
 | armeabi‑v7a | Older 32-bit devices |
-| x86_64 | Emulators / virtual machines |
+| x86_64 | Android emulator / virtual machine |
 
 <details>
-<summary><b>📝 What's new in v1.11.35 and v1.11.33 · Click to expand</b></summary>
+<summary><b>📝 Recent release highlights (click to expand)</b></summary>
 
-> **V1.11.35 230 diagnostic rules · 1,278 medical cases · verifiable conclusions** (released 2026-12-03)
->
-> **1. Diagnostic rules: 172 → 230, all 14 clarification groups complete**
-> - **How to use**: Diagnosis tab → "Symptom self-check" → constitutional gate (required) → advanced clues → eleven questions. When one symptom set matches two formulas, the app asks the distinguishing question (loose stools? thirst?) instead of silently picking the first.
-> - **Added this release**: fluid disorders 7, phlegm and propped-up fluid 10, lesser-yin throat pain 5, vomiting, hiccup and diarrhea 7, malaria 4, sores and abscesses 2, cinnamon/twigs/epigastrium variants 5, gynecological miscellaneous 6, lesser-yin counterflow 3, lily disease 6, fire-counterflow and kudzu types 4.
-> - **Clarification questions**: `kD1`–`kD14` all in place (`kD8`–`kD14` added in this release).
-> - **Rescued rules**: 10 comorbidity checkboxes added, bringing 21 rules back within reach that had only been triggerable from unit tests.
->
-> **2. Case library: 233 cases added, four examinations split out**
-> - **How to use**: Cases tab → open any record; the four examinations render as 【chief complaint / inquiry / inspection / pulse】.
-> - **Data**: 233 original case records merged with unified formatting, 1,278 usable cases in total; 15 duplicate groups merged, 119 viewpoint cells filled, all "same as above" placeholder rows removed.
-> - **Display**: card titles capped at the first sentence plus 20 characters, so long sentences no longer break the layout.
->
-> **3. Verifiable self-check conclusions, one tap into AI**
-> - Each matched symptom opens to show whether it is a required (★) or reference (Q) signal for each formula; signals that decide nothing are labelled as such.
-> - The result page lists comparable Master Ni cases (≥2 matching symptoms), with the formula column showing what he actually prescribed.
-> - One tap converts the checklist into structured four-examination text for Ask-Ni-Hai-Xia AI, with dedicated query terms so boilerplate cannot crowd out symptoms.
->
-> **4. Retrieval tells the truth**
-> - When Ask-Ni-Hai-Xia AI misses, the app no longer always says "no lecture content": a failed index load now reports its reason, and a healthy load reports the entry count and the actual query terms.
->
+> **v1.12.0 Brand & visual refresh**: officially renamed to "Ziwu TCM" with a new indigo-blue + cinnabar-red color system; all avatars, icons and the website updated; full color specification added ([docs/color_spec.md](docs/color_spec.md)).
+
+> **v1.11.35 Differentiation rules expanded to 230 · Cases to 1278 · Self-check conclusions verifiable** (2026-12-03)
+> - **Differentiation rules 172 → 230**: added water-pathology 7, phlegm-fluid 10, Shaoyin sore throat 5, vomiting/diarrhea 7, malaria 4, sores 2, Gui Zhi/Zhi Zi/Xie Xin variants 5, gynecological 6, Shaoyin Sini family 3, Baihe 6, fire-rebellion/Ge Gen 4; differentiation questions `kD1`–`kD14` all in place; 10 concurrent-symptom checkboxes brought 21 previously unreachable rules back to life.
+> - **Case library +233 cases**: 1278 usable cases; the four examinations split into independent 【Chief complaint / Inquiry / Inspection / Pulse】 columns; 15 duplicate groups merged and 119 "Viewpoint" rows added; card titles trimmed to "first sentence + 20 chars".
+> - **Self-check conclusions verifiable**: every matched symptom can be tapped to see which formulas use it as required (★) or reference (Q) signal; the result page shows similar Master Ni cases; one tap sends structured four-examination text to Ask Master Ni AI.
+> - **Honest empty state**: no longer disguises "index not loaded" as "no matching lecture".
 > See [Release Notes](release_notes/v1.11.35.md).
 
-> **V1.11.34 Tianji redesign, Di Ji travelogue, illustrated charts, upgraded AI metaphysics readings, reading progress** (released 2026-11-18)
->
-> **1. Tianji lectures: from a single 166-section list to a three-level index**
-> - **How to use**: Home - "Tianji Lectures" - browse 9 grouped works (Tianji Essentials / Zi Wei Dou Shu / Physiognomy / Feng Shui), tap one for its searchable section list (title or full text, numbered with a one-line preview) - tap a section to read.
-> - **New 10th work, the Di Ji travelogue**: Master Ni's field notes from Shaanxi, Hanzhong, Wudang Mountain and Guilin/Yangshuo - 21 date-based sections under the "Di Ji / Travelogue" group.
-> - **No more raw HTML**: the Affliction-palace body map and the Yi Zhong Sheng Ren Bagua/decade diagrams are now clean illustrations; their text remains searchable.
->
-> **2. Ask-Ni-Hai-Xia AI: a separate metaphysics mode plus two chart entry points**
-> - **How to use (Zi Wei)**: Tools - Zi Wei chart - enter birth data - tap the chat icon at top right; the chart is attached automatically with a ready-made interpretation prompt.
-> - **How to use (BaZi)**: Tools - BaZi chart - enter birth data - same chat icon.
-> - **Interpretation policy**: chart facts are shown separately and labelled "computed locally", never mixed with lecture quotations; tendencies only, no certainties, and no medical, investment or legal conclusions.
-> - **Retrieval quality**: metaphysics queries are split into terms then ranked by relevance (previously "BaZi" matched 60 of 99 subtitle files); 188 curated lecture sections are merged with subtitles, deduplicated, with lectures preferred.
-> - **Current decade**: the chart digest now includes the decade palace, its main star and Heavenly Stem/Branch, so the model no longer has to invent it.
->
-> **3. Reading progress**
-> - All 16 reading entry points (Tianji, classics, Shang Han Lun, Jin Gui Yao Lue, Nei Jing, materia medica, acupuncture, case studies, Zi Wei examples, etc.) remember where you stopped; reopen the app or switch to Traditional Chinese and you return to the same spot. Reaching the end marks the item as read and clears the record.
->
+> **v1.11.34 Tian Ji lecture rework · Di Ji travelogue · Illustrated charts · AI reading upgrade · Reading progress memory**
+> - Tian Ji lectures changed from 166 sections on one page to a three-level directory (9 category cards → searchable section list → text), plus new chapter 10 "Di Ji" travelogue (21 sections).
+> - Charts for the Zi Wu Liu Zhu clock, body-part diagram and Xiantian/Houtian bagua are now clear images; text inside remains searchable.
+> - Zi Wei / Ba Zi chart results can be sent to Ask Master Ni AI with one tap; chart facts are isolated and marked "computed by local engine", giving tendencies rather than verdicts.
+> - All 16 reading entries remember your progress; reopening the app or switching Traditional Chinese returns you to where you left off.
 > See [Release Notes](release_notes/v1.11.34.md).
 
-> **V1.11.33 Acupoint detail UX · Clinical notes normalized · Lecture & classic index fixes**
->
-> **1. A better acupoint detail page**
-> - **Swipe left/right** to move through acupoints of the same meridian in canonical order; a "N of M" indicator shows the position, and vertical scrolling is unaffected.
-> - **Bookmarks**: a bookmark button in the app bar; the Favorites list links back to the detail page.
-> - **No more clipped attributes**: long attribute text now wraps, so it stays readable on narrow screens and at 200% system text scale (verified across 7 screen sizes × 3 text scales).
->
-> **2. Clinical notes normalized across the library**
-> - All 401 entries now use the same `【】` bracket headings; 67 distinct heading wordings consolidated into 6 standard ones (100% compliant). Editorial notes, third-party proofreading marks, fabricated formulas and content belonging to other acupoints were removed.
->
-> **3. Lecture and classic index fixes**
-> - The lecture index now disambiguates by meridian chapter, fixing 9 cross-meridian same-name acupoints; indexed acupoints rose from 389 to 394.
-> - Variant-character aliases added to the classics entry (Fuyang, Yixi), bringing *Zhen Jiu Da Cheng* coverage to 378/401.
->
-> **4. Other fixes**
-> - Removed the duplicated "formula" card; sparse-data acupoints (Yintang, Zhongshu, Jimai) now open normally.
->
->
-> **5. README image fixes (fixed in this release)**
-> - The `📥 Download` version badge rendered as a blank box — the emoji inside `label` was unencoded and shields returned 400; now `%F0%9F%93%A5`.
-> - The x86_64 badge showed "badge not found" — the parentheses in `x86_64 (VM)` terminated the URL early; now `%28` / `%29`.
-> - All four APK badges showed only their left half — the message segment used a **U+2011 non-breaking hyphen** as separator, so shields could not parse it; replaced with an ASCII `-`. Fixed in all three READMEs; 15 badges verified for a complete `aria-label`.
+> **v1.11.33 Acupoint detail upgrade · Clinical insights normalized · Lecture & classic index fixes**
+> - Acupoint detail supports swipe between points on the same meridian, adds bookmarking, and no longer truncates long attributes (validated across 7 sizes × 3 text scales = 21 combos).
+> - 401 clinical insights normalized (standard headers 67 → 6, 100% conformant).
+> - Fixed 9 same-name-different-point cross-chapter mismatches; indexed acupoints 389→394; searchable points in Zhenjiu Dacheng up to 378/401.
 > See [Release Notes](release_notes/v1.11.33.md).
 
-</details>
-
-<details>
-<summary><b>Historical changelog (v1.11.32 and earlier)</b></summary>
-
-> **V1.11.32 Ask Master Ni AI (local lecture retrieval + bring-your-own endpoint) · Symptom self-check · In-answer linking · Formula contraindications in context**
->
-> ![v1.11.32 Ask Master Ni AI and symptom self-check](docs/images/screenshot_v1131_llm_ask.webp)
->
-> **1. Ask Master Ni AI**: a question is first retrieved against the offline lecture library (394 Shang Han Lun clauses / Jin Gui / 72 acupuncture lectures / 335 materia-medica lectures / 1,257 case records / 48 ancient-modern disease-name pairs / 401 acupoints / 314 formulas). The matched original passages are fed to the model **together with their sources**, and the persona hard-constrains it to answer only from those passages — if the lectures do not cover something it must say so, rather than invent clause numbers or formulas. **The endpoint is yours** (OpenAI-compatible base URL / API key / model name, with one-tap model listing) and is **off by default**; when off, the app makes no network requests, and the key is stored only in the local SQLite database. Conversations persist locally (DB v6) and survive leaving the page or killing the app; a session drawer groups history into today / yesterday / last 7 days / earlier, with switch, rename and delete. Any formula mentioned in an answer that appears in neither the passages nor the case records is flagged as "N formula names not found in the lecture passages". Contraindications and key points for all 313 formulas are also placed in context, so the model can answer "when must this formula NOT be used".
->
-> **2. Symptom self-check**: the "Diagnosis" tab gains a one-page triage — cold/heat overview (required) → advanced clues (optional, multi-select) → eleven questions; three selections are enough for a conclusion. Results show the six-meridian assignment, pattern, confidence, matched symptoms and reasoning, with formulas tappable through to detail pages. If all six of Master Ni's health baselines are met, it says so directly instead of forcing a formula. Positioned as fast triage; for complex presentations the chat-style interview is still recommended.
->
-> **3. In-answer linking**: formula, herb and acupoint names in answers automatically become tappable links to their detail pages (longest-match first, formulas take precedence, acupoints carry an exclusion list so short names like "Taiyang" or "Guangming" are not mis-linked). Every entry under "N local lecture passages referenced" can be opened as the original text, so you can check whether the answer actually follows the lectures.
->
-> **4. Fixes and engineering**: fixed a name collision between the extra "Xiaoke" acupoint and the disease name "Xiaoke", which made "how to differentiate Xiaoke" be misrouted as an acupuncture query and pushed the Jueyin chapter out of context; fixed a title-mark split in the "Found in the Classics" index (Song 175 Gancao Fuzi Tang was missed and Fuzi Tang mis-linked, with Song 177 and 112 corrected as well); added regression tests (symptom→formula reachability 7/8, link injection 5, session persistence 3, source audit 3, formula contraindications 5); full `flutter test` 868 passed / 2 failed (both pre-existing baseline failures).
->
+> **v1.11.32 Ask Master Ni AI · Symptom self-check · In-answer links · Formula contraindications in context**
+> - Local retrieval first (394 Shang Han Lun clauses / Jin Gui / acupuncture / materia medica / 1257 cases / 48 disease-name mappings) then your own model; source audit, formula contraindications (313 formulas), multi-session persistence.
+> - One-page self-check on the Differentiation tab: cold-heat general principle (required) → advanced clues → eleven questions; 3 selections yield meridian / pattern / confidence.
+> - Formula, herb and acupoint names in answers become tappable links; reference snippets open the original text.
 > See [Release Notes](release_notes/v1.11.32.md).
->
 
+> **Earlier highlights**: v1.11.31 unified Song-edition Shang Han Lun; v1.11.30 full clause-card annotations · Traditional display; v1.11.29 acupuncture lecture library (72 articles); v1.11.28 text scale 200% · original classics · full-text classic search; v1.11.26 14-meridian acupoint charts · national ear-point standard; v1.11.25 Yi Jing 64 hexagram illustrations · four time-based point-selection methods · three Yunqi charts; v1.11.24 six extraordinary meridians grouping · national point order; v1.11.23 clause-level Shang Han Lun / Jin Gui Yao Lue library; v1.11.22 almanac deity search · folk fortune tools; v1.11.19 structured Neijing entry search · dark-mode body fix; v1.11.17 dream interpretation · pediatric guansha; v1.11.15 dual chart entries · almanac overview; v1.11.13 Ba Zi shensha expansion · almanac cards · Yuxiaji omens; v1.11.12 one-tap materia medica; v1.11.11 alias merge; v1.11.10 chart library · solar-term wellness; v1.11.9 patient oral profiles. Historical versions: [GitHub Releases](https://github.com/wangmm0719/ZIWU-app/releases); full log: [CHANGELOG.md](CHANGELOG.md).
 
-> **V1.11.31 Unified Song-edition Shang Han Lun · Fixed "Found in the Classics" on formulas · Standardized layout**: Shang Han Lun assets were switched wholesale to Song-edition clause numbering (390 clauses + 4 appendices = 394 chapters), with list names unified as "Song edition N ·"; the classics index (1728 entries) and formula index (279 entries) were rebuilt and aligned; "Found in the Classics" jumps were completed for 8 formulas and the mistaken "Xingzi Tang" link was removed; clause-card layout was standardized and R1 was cleared. See [Release Notes](release_notes/v1.11.31.md).
-> 
-> **V1.11.30 Full clause-card commentary coverage · Traditional Chinese display · Case records simplified**: all 839 clause cards (384 from Shang Han Lun + 433 from Jin Gui Yao Lue) now have commentary (22 groups of Q&A cards merged); Traditional Chinese display toggles added to reading pages / herb detail pages / formula detail pages (OpenCC dictionary-level); all three search entries accept Traditional Chinese input; case records fully converted to Simplified Chinese + 135 herb alias mappings. See [Release Notes](release_notes/v1.11.30.md).
-> 
-> **V1.11.28 Font size 200% · Original classic texts (Ling Shu / Zhenjiu Dacheng) · Classics full-text search · Smoothness improvements**: the font-size cap was raised from 150% to 200%, and the "only the home page follows the font size" bug was fixed — detail pages, Settings, and dialogs now follow it too; a new "Original Classic Texts" library was added: 82 chapters of the Ling Shu + 339 chapters of Yang Jizhou's Ming-dynasty Zhenjiu Dacheng, with a readable, searchable table of contents and tappable formula / herb names in the text; global search gains a "Classics" group spanning Shang Han Lun / Jin Gui Yao Lue / Neijing lecture transcripts and original classic texts, 1327 entries in total, tap to jump to a chapter; fixed the contrast problem where search-result titles were nearly invisible in light mode; knowledge-base tab switching and long-list scrolling got keep-alive and filter-cache optimizations. See [Release Notes](release_notes/v1.11.28.md).
-> 
-> **V1.11.26 Fourteen-meridian circulation acupoint charts · National-standard ear acupoint library · Five Movements and Six Qi three-chart layout fix**: the acupuncture page adds "Meridian Charts" — 14 circulation acupoint charts for the twelve regular meridians plus the Ren and Du vessels, with 6× pinch zoom to read point names; ear acupoints are fully integrated with GB/T 13734-2008 "Nomenclature and Location of Auricular Points" — a 93-point national-standard library (10 zone filters + point-name / pinyin / code search, 18 old names automatically merged into national-standard names) and the Annex A standard location chart (front 84 points / back 9 points) bundled directly; acupuncture prescription data expanded to 384 entries (merging Master Ni's BBXX disease point pairings, +127 entries); the Five Movements and Six Qi three-chart layout was fixed (the Six Qi chart's three text layers now run along tangents without overlap, and the Five Elements chart's palace circles were rebalanced) plus a 7-year engine classics-arbitration correction. See [Release Notes](release_notes/v1.11.26.md).
-> 
-> **V1.11.25 Yi Jing 64-hexagram illustrations · Four TCM time-based acupoint-opening methods · Five Movements and Six Qi three charts**: each Yi Jing hexagram detail page adds a traditional allegorical illustration (all 64 hexagrams, one-to-one with hexagram names, silently hidden if missing); the "TCM time-based acupoint-opening calculator" shows four methods side by side (Na Zi Fa / Na Jia Fa / Ling Gui Ba Fa / Fei Teng Ba Fa), instantly giving the day and hour stems-branches and open acupoints, with return-to-source and calculation steps; three new Five Movements and Six Qi visualizations (Yun Qi Five Elements chart / Five Movements chart / Six Qi chart) redraw for any chosen date with the current step highlighted, and bring in year-movement disease signs, Si Tian / Zai Quan, and the original text of the Neijing great treatises. See [Release Notes](release_notes/v1.11.25.md).
-
-> **v1.11.29 Acupuncture lecture-transcript reading library (72 chapters) · Bidirectional lecture-transcript ⇄ acupoint linking · Lecture transcripts in global search · Hideable solar-term card**
-> 
-> ![v1.11.29 Acupuncture lecture-transcript reading library](docs/images/screenshot_v1129_zhenjiu_lecture.webp)
-> 
-> From left to right: ① Acupuncture lecture-transcript entry ② Chapter list ③ Lecture transcript reading (acupoints / formulas / herbs automatically linked) ④ "Lecture Notes" card on acupoint detail ⑤ Lecture mention list ⑥ Hideable solar-term card. See [Release Notes](release_notes/v1.11.29.md).
-> 
-> **V1.11.24 Six extraordinary-meridian groups added to acupoint filtering · National-standard acupoint order**: the meridian filter grows from 15 groups to 21, adding Chong Mai / Dai Mai / Yin Wei Mai / Yang Wei Mai / Yin Qiao Mai / Yang Qiao Mai; 57 crossing points get secondary-key labels, multi-meridian points faithfully appear in every group they belong to (Gongsun appears in both "Spleen Meridian" and "Chong Mai"), and searching "Chong Mai" directly hits its crossing points; also shipped: national-standard acupoint order within the twelve regular meridians / Du and Ren groups, a same-named parallel-point secondary-key fix, and link suppression for "Uterus". See [Release Notes](release_notes/v1.11.24.md).
-> 
-> **V1.11.23 Shang Han Lun / Jin Gui Yao Lue clause-level reading library · Bidirectional formula ⇄ clause linking**: the knowledge base adds a "Shang Han Lun / Jin Gui Yao Lue" tab, and the 380 Shang Han Lun chapters and 453 Jin Gui Yao Lue chapters are broken from "one big file per chapter" down to **clause level** for clause-by-clause reading; formula / herb names in the text jump to detail pages in one tap, and "Found in the Classics" on formula detail pages lists in reverse the Shang Han Lun / Jin Gui Yao Lue clauses **specifically introducing that formula**; also fixed unresponsive body links on Markdown reading pages. See [Release Notes](release_notes/v1.11.23.md).
-> 
-> **V1.11.22 Almanac deity-festival search · Dream / body-omen records + folk-metaphysics toolset**: three enhancements since v1.11.19 — the toolbox now hosts "Yuan Tiangang bone-weight / Shou Sheng debt lookup / Xuanyuan Huangdi four-seasons song" as folk references, clearly zoned into TCM vs metaphysics (and the date picker's English fallback was fixed); the almanac, Zhou Gong dream interpretation, and Yu Xia Ling Zhao gain "deity-festival search / dream journal / body-omen record" quick entries, all reusing the Bookmark system with zero new tables and zero migrations. See [Release Notes](release_notes/v1.11.22.md).
-> 
-> **V1.11.19 Neijing structured entry search · Dark-mode body text fix · Early/late Zi hour lunar-calendar correction**: added the "Huangdi Neijing structured entry search" page (52 entries / 10 dimensions, four separated fields: original text · source · vernacular · Master Ni's interpretation, six-field search + dimension + tag cross-filtering); fixed unreadable white text on a light-blue background in Markdown reading pages' dark mode (contrast 1.09→9.50); fixed the lunar calendar lagging one day and the hour pillar landing on Hai under early/late Zi hour × True Solar Time. See [Release Notes](release_notes/v1.11.19.md).
-> 
-> **V1.11.17 Zhou Gong dream interpretation · Childhood Guan Sha · Early/late Zi hour correction constraints implemented**: added the "Zhou Gong Dream Interpretation" module (412 folk dream interpretations, keyword/category search, fortune annotations); added the "Childhood Guan Sha" module (36 guan + 18 extended sha, with calculation and encyclopedic search, plus a folk-culture reference Disclaimer); the Zi Wei chart's early/late Zi hour correction was refactored, with the original birth time read-only and the lunar-calendar display following the corrected stems-branches. See [Release Notes](release_notes/v1.11.17.md).
-> **V1.11.15 Dual chart entries in the chart library · Almanac Tung Shing overview · Natal clash warning**: tapping a saved chart in the chart library lets you choose a "Zi Wei / Ba Zi" chart, with birth data prefilled for instant casting; the Ba Zi chart page gains an "Add to chart library" entry (sharing the library with Zi Wei); the daily Chinese almanac adds a "Tung Shing overview" card (auspicious hours + directions of the God of Wealth / God of Joy / God of Blessings) and a natal clash warning; the day-switch gesture changes to horizontal drag to prevent mis-taps; the suitable / unsuitable columns are merged. See [Release Notes](release_notes/v1.11.15.md).
-> **V1.11.13 Ba Zi Shen Sha expansion · Almanac deity festivals / zodiac clash / Chaoshan folk customs · Yu Xia Ling Zhao**: the Ba Zi chart adds 11 Shen Sha (Tai Ji nobleman / Guo Yin / Jin Yu / Fu Xing nobleman / De Xiu / Hong Luan / Tian Xi / Gu Chen / Gua Su / Jie Sha / Wang Shen); the daily Chinese almanac adds three cards — Yu Xia Ji deity festivals (125 lunar days), zodiac clash (day's earthly branch → clashing sign), and Chaoshan folk customs (94 lunar days), with the three sources de-duplicated at runtime without overriding each other; a new folk module "Yu Xia Ling Zhao" is added (Yu Xia Ji body-omen divination: twelve-double-hour omens + crow / magpie calls + lamp-flower divination). See [Release Notes](release_notes/v1.11.13.md).
-> **V1.11.12 One-tap materia medica · Three-level detail page structure**: every row in the herb-library list / search is now tappable into a detail page; herb names (including aliases) in case records and closed-door-course texts jump straight to the herb page; related content on herb detail pages is reorganized into three entries — "Related case records / Related closed-door courses / Formulas containing this herb" → a clean list → detail, for a tidier page. See [Release Notes](release_notes/v1.11.12.md).
-> 
-> **V1.11.11 Same-herb alias merge · Alias search fix**: 18 groups of alias duplicates were merged into single entries (479→461), search was consolidated to the single entry point matchesQuery, and old names (e.g. "茈胡") now also hit "柴胡"; the three-chart joint participation and Ba Zi completion (Ten Gods / Xun Kong / punishments, clashes, combinations, harms / twelve life-stage gods) landed. See [Release Notes](release_notes/v1.11.11.md).
-> 
-> **V1.11.10 Charts on the go · Solar-term wellness**: added "My Chart Library" (enter birth data once, review anytime), a standalone "Solar-term wellness" section (24 solar-term health tips + Master Ni's solar-term analysis), daily Chinese almanac swipe gestures (up/down to change day, left/right to change month), and automatic opposite-palace star analysis for empty major-luck palaces. Four folk-culture reference enhancements, all offline, testable, and introducing no medical-diagnosis claims. See [Release Notes](release_notes/v1.11.10.md).
-> 
-> **V1.11.9 Let the clauses speak plain language**: added "What the patient would say" colloquial profiles to 170 classical formulas (plain language + differentiation indicators + treatment + original clause), with a colloquial card on the result page that can be checked line by line; the engine also now understands modern symptom words like "aversion to cold" and "aversion to wind" — the old problem where these words literally missed the classical clauses and could not be linked to formulas is now covered by colloquial-corpus fallback recall, with a "enhancement cap < 1" non-degradation invariant ensuring the original correct ordering is never disrupted.
-> 
-> **Includes the V1.11.8 healthy-person baseline determination**, the eight-dimension method for true/false cold and heat, the Six-Meridian formula quick-reference typing, and all other historical fixes.
-> Historical versions: see [GitHub Releases](https://github.com/wangmm0719/ZIWU-app/releases)
 </details>
 
 ### 🍎 iOS: not on the App Store — self-sign to install
 
-The iOS package (IPA) ships with every Release from this project, but it is **not on the App Store** — Apple refuses unsigned apps, so there is no one-tap install. Sign the IPA once with your own Apple ID — **no jailbreak, no $99/year developer account needed**. Pick a route:
+The iOS package (IPA) is published with each Release, but **not on the App Store** — Apple does not allow unsigned apps, so there is no one-tap install. Sign once with your own Apple ID to install, **no jailbreak and no ¥688/year developer account needed**. Choose one based on whether you have a computer:
 
-| Your situation | Use | Guide |
+| Your situation | What to use | Tutorial |
 |:---|:---|:---|
-| **iOS 27+, no computer** | **SideInstaller** (everything on the phone) | **[SideInstaller guide, no PC needed](docs/sideinstaller_guide.md)** |
-| Have a computer | iloader + SideStore | **[SideStore guide](docs/sidestore_guide.md)** |
-| iOS below 17.4 | Not supported | — |
+| **iOS 27+, no computer** | **SideInstaller** (all on the phone) | **[SideInstaller guide](docs/sideinstaller_guide.md)** |
+| Have a computer (Windows / macOS) | iloader + SideStore | **[SideStore guide](docs/sidestore_guide.md)** |
+| Below iOS 17.4 | Not supported | — |
 
-- **IPA**: No prebuilt IPA is attached to this repo; run the **Build iOS (unsigned IPA)** workflow in [Actions](https://github.com/wangmm0719/ZIWU-app/actions) to build one (unsigned, self-sign required).
-- **Cost**: re-sign on the phone every 7 days (~1 min). Expiry blocks launching but keeps your data
-- **Requires**: a spare Apple ID and Wi-Fi (cellular does not work for signing)
+- **IPA download**: this repository does not attach a prebuilt IPA; run the **Build iOS (unsigned IPA)** workflow manually in [Actions](https://github.com/wangmm0719/ZIWU-app/actions) to build one (unsigned, self-sign required)
+- **Cost**: re-sign on the phone every 7 days (~1 minute). When the certificate expires the app will not open, but data is not lost
+- **Prerequisites**: an idle Apple ID and Wi-Fi (signing cannot use cellular data)
 
-> ⚠️ **Not recommended for elderly family members** — 7 days without re-signing and it will not open. Long-term distribution requires TestFlight / App Store plus an Apple Developer Program membership ($99/year).
+> ⚠️ **Not recommended for elderly users** — if not renewed in 7 days the app will not open. For stable long-term distribution only TestFlight / App Store works, which needs Apple Developer Program (¥688/year).
 
 ### 🔨 Method 2: Build from Source
 
-You need a Flutter development environment set up first (see [Quick Start](#-quick-start)).
+Requires a configured Flutter environment (see [🚀 Quick Start](#quick-start)).
 
 ```bash
 git clone https://github.com/wangmm0719/ZIWU-app.git
@@ -601,7 +549,7 @@ flutter pub get
 flutter build apk --release
 ```
 
-The build output is in `build/app/outputs/flutter-apk/`. For per-architecture builds:
+Output is in `build/app/outputs/flutter-apk/`. For per-ABI builds:
 
 ```bash
 flutter build apk --release --target-platform android-arm64      # arm64-v8a
@@ -610,6 +558,8 @@ flutter build apk --release --target-platform android-x64        # x86_64
 ```
 
 ---
+
+<a name="quick-start"></a>
 
 ## 🚀 Quick Start
 
@@ -649,6 +599,15 @@ flutter test
 # Static analysis
 flutter analyze
 ```
+
+---
+
+### First-Time Tips
+
+1. After opening the app, first choose default gender, diagnosis detail level and font size in "Settings" according to your preference;
+2. Go to the "Differentiation" tab and start with "Symptom Self-Check" to understand the Q&A logic of Six-Meridian differentiation;
+3. Go to the "Knowledge Base" tab to search common formulas, herbs and acupoints and confirm offline data integrity;
+4. When you need AI assistance, configure an endpoint per the [Free Model Configuration Guide](docs/free_api_guide.md) before enabling "Ask Master Ni AI".
 
 ---
 
@@ -699,11 +658,12 @@ No budget for an API? Three free options, 5 minutes to set up —
 | `android/key.properties` | Release signing configuration (not committed, see the template) |
 | `assets/data/changelog.json` | Structured changelog driving the "About" page and update dialog |
 | `assets/data/formula_oral_hints.json` | Patient colloquial corpus (170 formulas: colloquial / differentiation indicators / treatment / original clause) |
-| `lib/theme/app_colors.dart` | 39 semantic color tokens (brand brown / warm neutrals / status colors / six Six-Meridian colors); hardcoded colors eliminated site-wide |
+| `lib/theme/app_colors.dart` | Semantic color tokens (indigo-blue brand primary / cool neutrals / status & interaction states / Six-Meridian colors); no hardcoded colors anywhere in the app |
+| `docs/color_spec.md` | Full color specification (light / dark, interaction states, WCAG contrast) |
 
-**Versioning rule**: the public version uses the `1.11.9` format, incrementing the third (patch) number with each release; the internal `build` number `+N` increases monotonically as the `versionCode`.
+**Versioning rule**: the public version uses the `1.12.0` format, incrementing the third (patch) number with each release; the internal `build` number `+N` increases monotonically as the `versionCode`.
 
-**Release method**: pushing a tag produces packages automatically — `git tag v1.11.10 && git push origin v1.11.10`; GitHub Actions produces the universal + three per-architecture APKs in about 6–12 minutes and publishes them to a same-named Release.
+**Release method**: pushing a tag produces packages automatically — `git tag v1.12.1 && git push origin v1.12.1`; GitHub Actions produces the universal + three per-architecture APKs in about 6–12 minutes and publishes them to a same-named Release.
 
 ---
 
@@ -769,6 +729,8 @@ lib/
 
 ---
 
+<a name="technical-architecture"></a>
+
 ## 🏗️ Technical Architecture
 
 ### Core Tech Stack
@@ -813,7 +775,7 @@ flowchart LR
 
 ---
 
-## 📜 Six-Meridian Pattern Differentiation System
+### Six-Meridian Pattern Differentiation System
 
 | Meridian | Chief signs | Principal formula | Key points |
 |:---:|:---|:---|:---|
@@ -891,6 +853,22 @@ no medical history or diagnosis records, and the API key stays in local SQLite. 
 
 ---
 
+<a name="notes"></a>
+
+## ⚠️ Notes
+
+### Read before use
+
+1. **Medical disclaimer**: this app is a **learning and assisted-reference tool** for TCM classical formulas; no pattern-differentiation result or formula suggestion can replace a licensed physician's diagnosis and treatment. Follow your doctor's advice for medication; seek medical care immediately for acute or severe conditions.
+2. **Medication safety**: dosage conversion, decoction methods and contraindications are for study comparison only; for toxic herbs such as Fuzi, always follow your physician and pharmacopoeia — never fill a prescription yourself based on app output.
+3. **Boundaries of folk modules**: Zi Wei Dou Shu, Yi Jing, Four Pillars, Liu Yao, dream interpretation and pediatric guansha are **traditional folk-culture references**, unrelated to medical diagnosis, and clearly separated in UI and wording.
+4. **Data and privacy**: all data is stored only in on-device SQLite and never uploaded; deleting the app or clearing app data removes diagnosis history, bookmarks and conversations — export bookmarks in Settings first if needed.
+5. **Network boundary**: "Ask Master Ni AI" is off by default with zero network requests when off; once enabled it only goes online when you ask a question. Optional free models are third-party services whose free policies and privacy terms are subject to their own official terms; API keys stay on-device only.
+6. **Version upgrades**: before installing across signatures or channels, uninstall the old version first (export bookmarks and diagnosis history before uninstalling); iOS self-signed installs need re-signing every 7 days, and an expired certificate does not affect stored data.
+7. **Data sources**: formulas, materia medica, acupoints, cases and classical texts come from the Renji system and public classics; some parsing is editorial/engineering inference and is marked in the app (e.g. solar-term analysis 【inferred】) — please cross-check with the originals when studying.
+
+---
+
 ## 🤝 Contributing
 
 Thanks for your interest in Ziwu TCM! We welcome all forms of high-quality contributions.
@@ -929,6 +907,8 @@ Please stay friendly, professional, and focused on the matter at hand. Keep disc
 
 ---
 
+<a name="open-source-license"></a>
+
 ## 📄 Open Source License
 
 This project is released under the **Apache License 2.0**.
@@ -956,12 +936,6 @@ This project is released under the **Apache License 2.0**.
 
 ---
 
-## ⚠️ Disclaimer
-
-This app is a TCM classical-formula **learning and auxiliary reference tool**; no pattern-differentiation result or formula suggestion can replace diagnosis and treatment by a licensed physician. Follow your doctor's advice when taking medication, and seek immediate medical care for acute or severe conditions. The metaphysics-related modules are folk-culture references and are unrelated to medicine.
-
----
-
 ## 🌟 Star History
 
 [![RepoStars](https://repostars.dev/api/embed?repo=wangmm0719%2FZIWU-app&theme=grape)](https://repostars.dev/?repos=wangmm0719%2FZIWU-app&theme=grape)
@@ -973,3 +947,4 @@ This app is a TCM classical-formula **learning and auxiliary reference tool**; n
 **⭐ If this project helped you, please give it a Star!**
 
 </div>
+

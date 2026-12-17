@@ -29,25 +29,25 @@ import '../services/yunqi_engine.dart';
 
 /// 浅色主题下的五行色。
 const Map<String, Color> _wxColorsLight = <String, Color>{
-  '木': Color(0xFF43A047), // 青绿
-  '火': Color(0xFFE53935), // 赤
-  '土': Color(0xFFFDD835), // 黄
-  '金': Color(0xFFB0BEC5), // 白（灰白属金）
-  '水': Color(0xFF1E88E5), // 蓝（玄）
+  '木': Color(0xFF2E7D4F), // 青绿
+  '火': Color(0xFFC0392B), // 赤
+  '土': Color(0xFFC9972F), // 黄（赭黄）
+  '金': Color(0xFF8A97A6), // 白（灰白属金）
+  '水': Color(0xFF2B6CB0), // 蓝（玄）
 };
 
 /// 深色主题下的五行色（整体提亮，保证在深底上仍可辨）。
 const Map<String, Color> _wxColorsDark = <String, Color>{
-  '木': Color(0xFF66BB6A),
-  '火': Color(0xFFEF5350),
-  '土': Color(0xFFFFD54F),
-  '金': Color(0xFFCFD8DC),
-  '水': Color(0xFF42A5F5),
+  '木': Color(0xFF6FC08F),
+  '火': Color(0xFFE6857A),
+  '土': Color(0xFFE4BC6E),
+  '金': Color(0xFFBCC7D4),
+  '水': Color(0xFF7FB3E0),
 };
 
 /// 五行兜底色（未知五行时）。
-const Color _wxFallbackLight = Color(0xFF9E9E9E);
-const Color _wxFallbackDark = Color(0xFFBDBDBD);
+const Color _wxFallbackLight = Color(0xFF8894A6);
+const Color _wxFallbackDark = Color(0xFFB4BECC);
 
 /// 取五行语义色。
 ///

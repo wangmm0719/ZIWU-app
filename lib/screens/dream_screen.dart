@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../data/database_helper.dart';
 import '../models/bookmark.dart';
 import '../data/dream_data.dart';
+import '../theme/app_colors.dart';
 
 /// 周公解梦 —— 《周公解梦大全》结构化数据集民俗占梦查询。
 ///
@@ -20,21 +21,21 @@ class _DreamScreenState extends State<DreamScreen> {
   String _query = '';
   String? _category; // null = 全部
 
-  /// 吉凶等级 → 基准色（绿系吉、蓝灰系平、橙红系凶）。
-  Color _auspiciousColor(String level) {
+  /// 吉凶等级 → 主题语义色（绿系吉、蓝灰系平、赭红系凶），随浅/深色主题自动适配。
+  Color _auspiciousColor(String level, AppColors c) {
     switch (level) {
       case '大吉':
-        return Colors.green;
+        return c.success;
       case '吉':
-        return Colors.teal;
+        return c.primary;
       case '平':
-        return Colors.blueGrey;
+        return c.onSurfaceVariant;
       case '凶':
-        return Colors.orange;
+        return c.warning;
       case '大凶':
-        return Colors.red;
+        return c.danger;
       default:
-        return Colors.grey;
+        return c.outline;
     }
   }
 
@@ -215,7 +216,7 @@ class _DreamScreenState extends State<DreamScreen> {
 
   Widget _buildDreamCard(DreamEntry e) {
     final cs = Theme.of(context).colorScheme;
-    final accent = _auspiciousColor(e.auspicious);
+    final accent = _auspiciousColor(e.auspicious, context.colors);
     return Card(
       elevation: 2,
       margin: const EdgeInsets.only(bottom: 12),

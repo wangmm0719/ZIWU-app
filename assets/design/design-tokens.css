@@ -3,20 +3,26 @@
 
 :root {
   /* 颜色 · light */
-  --color-primary: #8B4513;
+  --color-primary: #274C77;
   --color-on-primary: #FFFFFF;
-  --color-primary-container: #F5D7BC;
-  --color-on-primary-container: #2B1A00;
-  --color-background: #FAF7F2;
+  --color-primary-container: #D8E4F3;
+  --color-on-primary-container: #10233D;
+  --color-background: #F5F7FA;
   --color-surface: #FFFFFF;
-  --color-surface-container-highest: #EFE8DF;
-  --color-on-surface: #201B15;
-  --color-on-surface-variant: #6F675C;
-  --color-outline: #857C71;
-  --color-danger: #C62828;
-  --color-warning: #9A5B00;
-  --color-success: #2E7D32;
-  --color-info: #1565C0;
+  --color-surface-container-highest: #E3E9F1;
+  --color-on-surface: #17202B;
+  --color-on-surface-variant: #556070;
+  --color-outline: #7C8898;
+  --color-danger: #B3261E;
+  --color-warning: #8A5A00;
+  --color-success: #1F6E4A;
+  --color-info: #0E6B74;
+  --color-primary-hover: #1F3E63;
+  --color-primary-pressed: #18314F;
+  --color-primary-disabled: #BFC9D6;
+  --color-on-primary-disabled: #3E4B5C;
+  --color-surface-hover: #EFF3F9;
+  --color-surface-pressed: #E2EAF5;
 
   /* 间距 */
   --space-xs: 4px;
@@ -44,19 +50,25 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-primary: #E0A878;
-    --color-on-primary: #4A2A08;
-    --color-primary-container: #5C3A10;
-    --color-on-primary-container: #F5D7BC;
-    --color-background: #191512;
-    --color-surface: #221D18;
-    --color-surface-container-highest: #2C2620;
-    --color-on-surface: #EFE9E2;
-    --color-on-surface-variant: #C4BBB0;
-    --color-outline: #8F867A;
-    --color-danger: #FFB4AB;
-    --color-warning: #FFB950;
-    --color-success: #81C784;
-    --color-info: #90CAF9;
+    --color-primary: #8FB4E8;
+    --color-on-primary: #0E2140;
+    --color-primary-container: #1E3A5F;
+    --color-on-primary-container: #D6E4F7;
+    --color-background: #0F141B;
+    --color-surface: #161D27;
+    --color-surface-container-highest: #242E3C;
+    --color-on-surface: #E6ECF3;
+    --color-on-surface-variant: #B4BECC;
+    --color-outline: #8894A6;
+    --color-danger: #F2B8B5;
+    --color-warning: #F2C46D;
+    --color-success: #7FD1AC;
+    --color-info: #7CCBD6;
+    --color-primary-hover: #A3C4F0;
+    --color-primary-pressed: #B8D2F5;
+    --color-primary-disabled: #3E4E63;
+    --color-on-primary-disabled: #B4C2D2;
+    --color-surface-hover: #202A37;
+    --color-surface-pressed: #293545;
   }
 }

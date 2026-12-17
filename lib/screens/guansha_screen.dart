@@ -9,6 +9,7 @@ import 'package:nihaisha_app/data/settings_repository.dart';
 import 'package:nihaisha_app/widgets/bazi_location_picker.dart' show BaZiLocationRow;
 import 'package:nihaisha_app/data/guansha_data.dart'
     show GuanshaEntry, searchGuansha;
+import 'package:nihaisha_app/theme/app_colors.dart';
 import 'package:nihaisha_app/engine/guansha_engine.dart'
     show GuanshaHit, matchGuansha, describeRule;
 
@@ -121,14 +122,14 @@ class _GuanshaScreenState extends State<GuanshaScreen>
     }
   }
 
-  Color _severityColor(String severity) {
+  Color _severityColor(String severity, AppColors c) {
     switch (severity) {
       case '重关':
-        return Colors.red.shade400;
+        return c.danger;
       case '中关':
-        return Colors.orange.shade400;
+        return c.warning;
       default:
-        return Colors.blueGrey;
+        return c.outline;
     }
   }
 
@@ -447,7 +448,7 @@ class _GuanshaScreenState extends State<GuanshaScreen>
 
   Widget _buildHitCard(ColorScheme cs, GuanshaHit h) {
     final e = h.entry;
-    final accent = _severityColor(e.severity);
+    final accent = _severityColor(e.severity, context.colors);
     return Card(
       elevation: 2,
       margin: const EdgeInsets.only(bottom: 12),
@@ -590,7 +591,7 @@ class _GuanshaScreenState extends State<GuanshaScreen>
   }
 
   Widget _buildWikiCard(ColorScheme cs, GuanshaEntry e) {
-    final accent = _severityColor(e.severity);
+    final accent = _severityColor(e.severity, context.colors);
     return Card(
       elevation: 2,
       margin: const EdgeInsets.only(bottom: 12),
@@ -636,7 +637,7 @@ class _GuanshaScreenState extends State<GuanshaScreen>
 
   void _showDetail(GuanshaEntry e) {
     final cs = Theme.of(context).colorScheme;
-    final accent = _severityColor(e.severity);
+    final accent = _severityColor(e.severity, context.colors);
     showModalBottomSheet(
       context: context,
       isScrollControlled: true,

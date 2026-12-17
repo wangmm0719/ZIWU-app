@@ -7,7 +7,7 @@
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <meta name="description" content="子午中医 · 倪海厦六经辨证中医诊断助手：经方方剂、药材、针灸、古籍讲稿与辨证推演，纯离线，仅供学习参考。">
-  <meta name="theme-color" content="#8B4513">
+  <meta name="theme-color" content="#274C77">
 
   <!-- 移动端全屏 + 状态栏配色 -->
   <meta name="mobile-web-app-capable" content="yes">
@@ -25,21 +25,21 @@
     空白页容易被当成挂了。canvasKit 起来后由下面的脚本移除。
   -->
   <style>
-    html, body { margin: 0; padding: 0; height: 100%; background: #FDFBF7; }
+    html, body { margin: 0; padding: 0; height: 100%; background: #F5F7FA; }
     #boot {
       position: fixed; inset: 0; display: flex; flex-direction: column;
       align-items: center; justify-content: center; gap: 14px;
       font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
-      color: #8B4513; background: #FDFBF7; z-index: 9999;
+      color: #274C77; background: #F5F7FA; z-index: 9999;
       transition: opacity .3s ease;
     }
     #boot .ring {
-      width: 34px; height: 34px; border: 3px solid #E8DCCB;
-      border-top-color: #8B4513; border-radius: 50%;
+      width: 34px; height: 34px; border: 3px solid #D8E1EC;
+      border-top-color: #274C77; border-radius: 50%;
       animation: spin 0.9s linear infinite;
     }
     #boot .t { font-size: 15px; letter-spacing: 2px; }
-    #boot .s { font-size: 12px; color: #A08A72; }
+    #boot .s { font-size: 12px; color: #6B7787; }
     @keyframes spin { to { transform: rotate(360deg); } }
     body.booted #boot { opacity: 0; pointer-events: none; }
   </style>

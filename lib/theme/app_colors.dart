@@ -1,21 +1,23 @@
 import 'package:flutter/material.dart';
 
-/// 语义化设计 Token（Design Tokens）——App 内颜色唯一来源（P0-3 根治）。
+/// 语义化设计 Token（Design Tokens）——App 内颜色唯一来源。
 ///
-/// 设计依据（设计师终稿）：品牌棕 seed #8B4513；中性系暖调去纯白纯黑；
-/// 状态系含 container；六经专用色 light 深 shade / dark 亮 shade（对比度≥4.5:1）。
+/// 设计依据：「青黛蓝 #274C77 + 朱砂红 #A63D2F」新中式配色。
+/// 中性系为冷瓷白 / 墨蓝黑（去纯白纯黑）；状态系含 container 与
+/// hover / pressed / disabled / active 交互态；六经专用色 light 深 shade /
+/// dark 亮 shade。所有正文前景色对比度 ≥4.5:1（WCAG AA），禁用态 ≥4:1。
 ///
 /// 使用方式：`Theme.of(context).extension<AppColors>()!`，或
 /// `context.colors`（见 [AppColorsContext]）。不要在页面内写裸颜色字面量。
 @immutable
 class AppColors extends ThemeExtension<AppColors> {
-  // ---- 主色系（品牌棕） ----
+  // ---- 主色系（青黛蓝） ----
   final Color primary;
   final Color onPrimary;
   final Color primaryContainer;
   final Color onPrimaryContainer;
 
-  // ---- 中性系（暖调） ----
+  // ---- 中性系（冷瓷白 / 墨蓝黑） ----
   final Color background;
   final Color surface;
   final Color surfaceContainerHighest;
@@ -24,6 +26,14 @@ class AppColors extends ThemeExtension<AppColors> {
   final Color onSurfaceVariant;
   final Color outline;
   final Color outlineVariant;
+
+  // ---- 交互状态色（normal / hover / pressed / disabled / active） ----
+  final Color primaryHover;
+  final Color primaryPressed;
+  final Color primaryDisabled;
+  final Color onPrimaryDisabled;
+  final Color surfaceHover;
+  final Color surfacePressed;
 
   // ---- 状态系 ----
   final Color danger;
@@ -56,7 +66,7 @@ class AppColors extends ThemeExtension<AppColors> {
   final Color meridianJueyinContainer;
   final Color onMeridianJueyin;
 
-  // ---- 工具页分区色（通用 / 中医暖褐 / 玄学冷紫） ----
+  // ---- 工具页分区色（通用 / 中医青瓷 / 玄学紫） ----
   final Color tcmZone;
   final Color metaphysicsZone;
 
@@ -73,6 +83,12 @@ class AppColors extends ThemeExtension<AppColors> {
     required this.onSurfaceVariant,
     required this.outline,
     required this.outlineVariant,
+    required this.primaryHover,
+    required this.primaryPressed,
+    required this.primaryDisabled,
+    required this.onPrimaryDisabled,
+    required this.surfaceHover,
+    required this.surfacePressed,
     required this.danger,
     required this.onDanger,
     required this.dangerContainer,
@@ -106,96 +122,108 @@ class AppColors extends ThemeExtension<AppColors> {
 
   /// 六经 container = 该色 12% alpha 叠加在底色上（light 白底 / dark 深底）。
   static Color _tint(Color c, {required bool dark}) {
-    final bg = dark ? const Color(0xFF221D18) : const Color(0xFFFFFFFF);
+    final bg = dark ? const Color(0xFF161D27) : const Color(0xFFFFFFFF);
     return Color.alphaBlend(c.withValues(alpha: 0.12), bg);
   }
 
   static final AppColors light = AppColors(
-    primary: const Color(0xFF8B4513),
+    primary: const Color(0xFF274C77),
     onPrimary: const Color(0xFFFFFFFF),
-    primaryContainer: const Color(0xFFF5D7BC),
-    onPrimaryContainer: const Color(0xFF2B1A00),
-    background: const Color(0xFFFAF7F2),
+    primaryContainer: const Color(0xFFD8E4F3),
+    onPrimaryContainer: const Color(0xFF10233D),
+    background: const Color(0xFFF5F7FA),
     surface: const Color(0xFFFFFFFF),
-    surfaceContainerHighest: const Color(0xFFEFE8DF),
-    surfaceContainerLow: const Color(0xFFF4EFE8),
-    onSurface: const Color(0xFF201B15),
-    onSurfaceVariant: const Color(0xFF6F675C),
-    outline: const Color(0xFF857C71),
-    outlineVariant: const Color(0xFFD6CDC0),
-    danger: const Color(0xFFC62828),
+    surfaceContainerHighest: const Color(0xFFE3E9F1),
+    surfaceContainerLow: const Color(0xFFEEF2F7),
+    onSurface: const Color(0xFF17202B),
+    onSurfaceVariant: const Color(0xFF556070),
+    outline: const Color(0xFF7C8898),
+    outlineVariant: const Color(0xFFCDD5E0),
+    primaryHover: const Color(0xFF1F3E63),
+    primaryPressed: const Color(0xFF18314F),
+    primaryDisabled: const Color(0xFFBFC9D6),
+    onPrimaryDisabled: const Color(0xFF3E4B5C),
+    surfaceHover: const Color(0xFFEFF3F9),
+    surfacePressed: const Color(0xFFE2EAF5),
+    danger: const Color(0xFFB3261E),
     onDanger: const Color(0xFFFFFFFF),
-    dangerContainer: const Color(0xFFFFDAD6),
-    warning: const Color(0xFF9A5B00),
-    warningContainer: const Color(0xFFFFE0B5),
-    success: const Color(0xFF2E7D32),
-    successContainer: const Color(0xFFC8E6C9),
-    info: const Color(0xFF1565C0),
-    infoContainer: const Color(0xFFD6E9FF),
-    meridianTaiyang: const Color(0xFFE65100),
-    meridianTaiyangContainer: _tint(const Color(0xFFE65100), dark: false),
-    onMeridianTaiyang: const Color(0xFF201B15),
-    meridianYangming: const Color(0xFFC62828),
-    meridianYangmingContainer: _tint(const Color(0xFFC62828), dark: false),
-    onMeridianYangming: const Color(0xFF201B15),
-    meridianShaoyang: const Color(0xFFD84315),
-    meridianShaoyangContainer: _tint(const Color(0xFFD84315), dark: false),
-    onMeridianShaoyang: const Color(0xFF201B15),
-    meridianTaiyin: const Color(0xFF1565C0),
-    meridianTaiyinContainer: _tint(const Color(0xFF1565C0), dark: false),
-    onMeridianTaiyin: const Color(0xFF201B15),
-    meridianShaoyin: const Color(0xFF6A1B9A),
-    meridianShaoyinContainer: _tint(const Color(0xFF6A1B9A), dark: false),
-    onMeridianShaoyin: const Color(0xFF201B15),
-    meridianJueyin: const Color(0xFF37474F),
-    meridianJueyinContainer: _tint(const Color(0xFF37474F), dark: false),
-    onMeridianJueyin: const Color(0xFF201B15),
-    tcmZone: const Color(0xFF9C6B3F),
-    metaphysicsZone: const Color(0xFF6A4C93),
+    dangerContainer: const Color(0xFFF9DEDC),
+    warning: const Color(0xFF8A5A00),
+    warningContainer: const Color(0xFFFBE7C0),
+    success: const Color(0xFF1F6E4A),
+    successContainer: const Color(0xFFCDE9DC),
+    info: const Color(0xFF0E6B74),
+    infoContainer: const Color(0xFFD0E8EA),
+    meridianTaiyang: const Color(0xFFB45309),
+    meridianTaiyangContainer: _tint(const Color(0xFFB45309), dark: false),
+    onMeridianTaiyang: const Color(0xFF17202B),
+    meridianYangming: const Color(0xFFB91C1C),
+    meridianYangmingContainer: _tint(const Color(0xFFB91C1C), dark: false),
+    onMeridianYangming: const Color(0xFF17202B),
+    meridianShaoyang: const Color(0xFF9A3412),
+    meridianShaoyangContainer: _tint(const Color(0xFF9A3412), dark: false),
+    onMeridianShaoyang: const Color(0xFF17202B),
+    meridianTaiyin: const Color(0xFF0F766E),
+    meridianTaiyinContainer: _tint(const Color(0xFF0F766E), dark: false),
+    onMeridianTaiyin: const Color(0xFF17202B),
+    meridianShaoyin: const Color(0xFF7E22CE),
+    meridianShaoyinContainer: _tint(const Color(0xFF7E22CE), dark: false),
+    onMeridianShaoyin: const Color(0xFF17202B),
+    meridianJueyin: const Color(0xFF334155),
+    meridianJueyinContainer: _tint(const Color(0xFF334155), dark: false),
+    onMeridianJueyin: const Color(0xFF17202B),
+    tcmZone: const Color(0xFF0F766E),
+    metaphysicsZone: const Color(0xFF6D28D9),
   );
 
   static final AppColors dark = AppColors(
-    primary: const Color(0xFFE0A878),
-    onPrimary: const Color(0xFF4A2A08),
-    primaryContainer: const Color(0xFF5C3A10),
-    onPrimaryContainer: const Color(0xFFF5D7BC),
-    background: const Color(0xFF191512),
-    surface: const Color(0xFF221D18),
-    surfaceContainerHighest: const Color(0xFF2C2620),
-    surfaceContainerLow: const Color(0xFF1E1A15),
-    onSurface: const Color(0xFFEFE9E2),
-    onSurfaceVariant: const Color(0xFFC4BBB0),
-    outline: const Color(0xFF8F867A),
-    outlineVariant: const Color(0xFF4F483E),
-    danger: const Color(0xFFFFB4AB),
-    onDanger: const Color(0xFF690005),
-    dangerContainer: const Color(0xFF93000A),
-    warning: const Color(0xFFFFB950),
-    warningContainer: const Color(0xFF6B4100),
-    success: const Color(0xFF81C784),
-    successContainer: const Color(0xFF1B5E20),
-    info: const Color(0xFF90CAF9),
-    infoContainer: const Color(0xFF1E4E7A),
-    meridianTaiyang: const Color(0xFFFFB74D),
-    meridianTaiyangContainer: _tint(const Color(0xFFFFB74D), dark: true),
-    onMeridianTaiyang: const Color(0xFFEFE9E2),
-    meridianYangming: const Color(0xFFE57373),
-    meridianYangmingContainer: _tint(const Color(0xFFE57373), dark: true),
-    onMeridianYangming: const Color(0xFFEFE9E2),
-    meridianShaoyang: const Color(0xFFFF8A65),
-    meridianShaoyangContainer: _tint(const Color(0xFFFF8A65), dark: true),
-    onMeridianShaoyang: const Color(0xFFEFE9E2),
-    meridianTaiyin: const Color(0xFF64B5F6),
-    meridianTaiyinContainer: _tint(const Color(0xFF64B5F6), dark: true),
-    onMeridianTaiyin: const Color(0xFFEFE9E2),
-    meridianShaoyin: const Color(0xFFBA68C8),
-    meridianShaoyinContainer: _tint(const Color(0xFFBA68C8), dark: true),
-    onMeridianShaoyin: const Color(0xFFEFE9E2),
-    meridianJueyin: const Color(0xFF90A4AE),
-    meridianJueyinContainer: _tint(const Color(0xFF90A4AE), dark: true),
-    onMeridianJueyin: const Color(0xFFEFE9E2),
-    tcmZone: const Color(0xFFD7A877),
-    metaphysicsZone: const Color(0xFFB39DDB),
+    primary: const Color(0xFF8FB4E8),
+    onPrimary: const Color(0xFF0E2140),
+    primaryContainer: const Color(0xFF1E3A5F),
+    onPrimaryContainer: const Color(0xFFD6E4F7),
+    background: const Color(0xFF0F141B),
+    surface: const Color(0xFF161D27),
+    surfaceContainerHighest: const Color(0xFF242E3C),
+    surfaceContainerLow: const Color(0xFF121821),
+    onSurface: const Color(0xFFE6ECF3),
+    onSurfaceVariant: const Color(0xFFB4BECC),
+    outline: const Color(0xFF8894A6),
+    outlineVariant: const Color(0xFF3B4757),
+    primaryHover: const Color(0xFFA3C4F0),
+    primaryPressed: const Color(0xFFB8D2F5),
+    primaryDisabled: const Color(0xFF3E4E63),
+    onPrimaryDisabled: const Color(0xFFB4C2D2),
+    surfaceHover: const Color(0xFF202A37),
+    surfacePressed: const Color(0xFF293545),
+    danger: const Color(0xFFF2B8B5),
+    onDanger: const Color(0xFF601410),
+    dangerContainer: const Color(0xFF8C1D18),
+    warning: const Color(0xFFF2C46D),
+    warningContainer: const Color(0xFF5A3E00),
+    success: const Color(0xFF7FD1AC),
+    successContainer: const Color(0xFF1B4D38),
+    info: const Color(0xFF7CCBD6),
+    infoContainer: const Color(0xFF0E4A52),
+    meridianTaiyang: const Color(0xFFE9B872),
+    meridianTaiyangContainer: _tint(const Color(0xFFE9B872), dark: true),
+    onMeridianTaiyang: const Color(0xFFE6ECF3),
+    meridianYangming: const Color(0xFFF09A9A),
+    meridianYangmingContainer: _tint(const Color(0xFFF09A9A), dark: true),
+    onMeridianYangming: const Color(0xFFE6ECF3),
+    meridianShaoyang: const Color(0xFFEA9F6E),
+    meridianShaoyangContainer: _tint(const Color(0xFFEA9F6E), dark: true),
+    onMeridianShaoyang: const Color(0xFFE6ECF3),
+    meridianTaiyin: const Color(0xFF7FD0C8),
+    meridianTaiyinContainer: _tint(const Color(0xFF7FD0C8), dark: true),
+    onMeridianTaiyin: const Color(0xFFE6ECF3),
+    meridianShaoyin: const Color(0xFFC4A7F2),
+    meridianShaoyinContainer: _tint(const Color(0xFFC4A7F2), dark: true),
+    onMeridianShaoyin: const Color(0xFFE6ECF3),
+    meridianJueyin: const Color(0xFFA9B8CC),
+    meridianJueyinContainer: _tint(const Color(0xFFA9B8CC), dark: true),
+    onMeridianJueyin: const Color(0xFFE6ECF3),
+    tcmZone: const Color(0xFF6FC7BC),
+    metaphysicsZone: const Color(0xFFB79BE8),
   );
 
   /// 六经名 → 主色（UI 层共用，替代散落的硬编码色）。
@@ -252,6 +280,12 @@ class AppColors extends ThemeExtension<AppColors> {
     Color? onSurfaceVariant,
     Color? outline,
     Color? outlineVariant,
+    Color? primaryHover,
+    Color? primaryPressed,
+    Color? primaryDisabled,
+    Color? onPrimaryDisabled,
+    Color? surfaceHover,
+    Color? surfacePressed,
     Color? danger,
     Color? onDanger,
     Color? dangerContainer,
@@ -296,6 +330,12 @@ class AppColors extends ThemeExtension<AppColors> {
       onSurfaceVariant: onSurfaceVariant ?? this.onSurfaceVariant,
       outline: outline ?? this.outline,
       outlineVariant: outlineVariant ?? this.outlineVariant,
+      primaryHover: primaryHover ?? this.primaryHover,
+      primaryPressed: primaryPressed ?? this.primaryPressed,
+      primaryDisabled: primaryDisabled ?? this.primaryDisabled,
+      onPrimaryDisabled: onPrimaryDisabled ?? this.onPrimaryDisabled,
+      surfaceHover: surfaceHover ?? this.surfaceHover,
+      surfacePressed: surfacePressed ?? this.surfacePressed,
       danger: danger ?? this.danger,
       onDanger: onDanger ?? this.onDanger,
       dangerContainer: dangerContainer ?? this.dangerContainer,
@@ -352,6 +392,12 @@ class AppColors extends ThemeExtension<AppColors> {
       onSurfaceVariant: l(onSurfaceVariant, other.onSurfaceVariant),
       outline: l(outline, other.outline),
       outlineVariant: l(outlineVariant, other.outlineVariant),
+      primaryHover: l(primaryHover, other.primaryHover),
+      primaryPressed: l(primaryPressed, other.primaryPressed),
+      primaryDisabled: l(primaryDisabled, other.primaryDisabled),
+      onPrimaryDisabled: l(onPrimaryDisabled, other.onPrimaryDisabled),
+      surfaceHover: l(surfaceHover, other.surfaceHover),
+      surfacePressed: l(surfacePressed, other.surfacePressed),
       danger: l(danger, other.danger),
       onDanger: l(onDanger, other.onDanger),
       dangerContainer: l(dangerContainer, other.dangerContainer),
